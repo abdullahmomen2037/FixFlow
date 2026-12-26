@@ -15,6 +15,8 @@ import { CustomerDetailScreen } from "../../features/customers/CustomerDetailScr
 import { JobsScreen } from "../../features/jobs/JobsScreen";
 import { JobDetailScreen } from "../../features/jobs/JobDetailScreen";
 import { NewJobScreen } from "../../features/jobs/NewJobScreen";
+import { DispatchScreen } from "../../features/jobs/DispatchScreen";
+import { CalendarScreen } from "../../features/jobs/CalendarScreen";
 import { PartsScreen } from "../../features/parts/PartsScreen";
 
 type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
@@ -25,6 +27,8 @@ const ROUTES: RouteDef[] = [
   { path: "/customers/:id", node: (nav) => <CustomerDetailScreen customerId={customerIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/parts", node: () => <PartsScreen />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/jobs", node: (nav) => <JobsScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/dispatch", node: (nav) => <DispatchScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/calendar", node: (nav) => <CalendarScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/jobs/new", node: (nav) => <NewJobScreen onNavigate={nav} />, roles: ["dispatcher", "manager"] },
   { path: "/jobs/:id", node: (nav) => <JobDetailScreen jobId={jobIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
 ];

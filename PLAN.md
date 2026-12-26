@@ -31,8 +31,8 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Timeline written on every move (blocks-data-gateway-crud)
 
 ## T05 Dispatch board and week calendar
-- [ ] Dispatch board columns with drag moves (blocks-data-gateway-crud)
-- [ ] Week calendar per technician with overlap warning (blocks-data-gateway-crud)
+- [x] Dispatch board columns with drag moves (blocks-data-gateway-crud)
+- [x] Week calendar per technician with overlap warning (blocks-data-gateway-crud)
 
 ## T06 My jobs phone page with hours, parts and notes
 - [ ] My jobs list and job details with checklist (blocks-data-gateway-crud)

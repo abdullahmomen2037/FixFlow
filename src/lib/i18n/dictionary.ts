@@ -144,6 +144,22 @@ export const defaultDictionary = {
   "timeline.empty": "Nothing has happened on this job yet.",
   "timeline.loadError": "Couldn't load the timeline.",
 
+  "dispatch.title": "Dispatch",
+  "dispatch.subtitle": "Drag a card to its next allowed column.",
+  "dispatch.subtitleRead": "The board, read only.",
+  "dispatch.emptyColumn": "No jobs in this status.",
+  "dispatch.allPriorities": "All priorities",
+  "dispatch.overdue": "Overdue",
+
+  "calendar.title": "Calendar",
+  "calendar.thisWeek": "This week",
+  "calendar.allTechnicians": "All technicians",
+  "calendar.technician": "Technician",
+  "calendar.unassigned": "Unassigned",
+  "calendar.noUnassigned": "Every job this week has a technician.",
+  "calendar.emptyTitle": "No jobs booked",
+  "calendar.empty": "No jobs booked this week.",
+
 
   "parts.title": "Parts",
   "parts.subtitle": "Stock on hand, reorder levels and prices.",

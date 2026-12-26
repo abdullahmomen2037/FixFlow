@@ -18,3 +18,13 @@
 {"type":"check_verified","check":"JB-02 AC3","by":"ran","how":"allowedMoves(In progress,tech) excludes Invoiced; move() sets banner refusalMessage -> \"You can\x27t move this job from In progress to Invoiced.\" (node check)"}
 {"type":"check_unverified","check":"JB-02 live signed-in move","why":"No signed-in session in the sandbox, so the gateway write and timeline read could not be exercised live"}
 {"type":"step_done","step":"T04"}
+{"type":"step_started","step":"T05"}
+{"type":"feature_started","feature":"DS-01"}
+{"type":"feature_started","feature":"DS-02"}
+{"type":"check_verified","check":"DS-01 AC1","by":"read","how":"handleDrop calls moveJob for staff; In progress->Done is in ALLOWED; moveJob writes setJobStatus + timeline with actorName. node check: staff In progress->Done allowed=true"}
+{"type":"check_verified","check":"DS-01 AC2","by":"read","how":"moveJob throws refusalMessage for a disallowed move; handleDrop shows it in banner; card stays (job.status unchanged). In progress->Invoiced not in ALLOWED (node check false)"}
+{"type":"check_verified","check":"DS-01 AC3","by":"read","how":"cards draggable only when isStaff; handleDrop returns early when !isStaff and onDragStart guards isStaff, so a technician drag changes nothing (node check true)"}
+{"type":"check_verified","check":"DS-02 AC1","by":"ran","how":"findOverlaps on two Sam Pike jobs Tue 09:00/09:30 60m returned exactly \"2 jobs overlap for Sam Pike, Tuesday 10:00.\" (node check, real algorithm)"}
+{"type":"check_verified","check":"DS-02 AC2","by":"ran","how":"editing one job to 10:00 makes findOverlaps return 0 (node check)"}
+{"type":"check_verified","check":"DS-02 AC3","by":"ran","how":"a job with no technician is excluded from findOverlaps and from technician columns; listed under Unassigned (node check unassigned=1, overlaps=0)"}
+{"type":"step_done","step":"T05"}
