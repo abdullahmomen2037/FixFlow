@@ -28,3 +28,13 @@
 {"type":"check_verified","check":"DS-02 AC2","by":"ran","how":"editing one job to 10:00 makes findOverlaps return 0 (node check)"}
 {"type":"check_verified","check":"DS-02 AC3","by":"ran","how":"a job with no technician is excluded from findOverlaps and from technician columns; listed under Unassigned (node check unassigned=1, overlaps=0)"}
 {"type":"step_done","step":"T05"}
+{"type":"step_started","step":"T06"}
+{"type":"feature_started","feature":"MJ-01"}
+{"type":"feature_started","feature":"MJ-02"}
+{"type":"check_verified","check":"MJ-01 AC1","by":"read","how":"MyJobsScreen filters jobs to technicianId===current user id; today/all tabs; card opens detail with Start job when status Assigned"}
+{"type":"check_verified","check":"MJ-01 AC2","by":"read","how":"Start job calls moveJob to In progress; checklist seeded with 4 DEFAULT_CHECKLIST items on job create; ChecklistPanel lists them (node check 4 items)"}
+{"type":"check_verified","check":"MJ-01 AC3","by":"ran","how":"Done gate: useChecklistComplete allTicked false when one unticked -> banner \"Tick all 4 checklist items before finishing.\" (node check)"}
+{"type":"check_verified","check":"MJ-02 AC1","by":"ran","how":"totalMinutes 60+90=150 formatted 2h 30m (node check)"}
+{"type":"check_verified","check":"MJ-02 AC2","by":"ran","how":"add 2 of stock 5 -> stock 3 via recordStockChange delta -qty (node check)"}
+{"type":"check_verified","check":"MJ-02 AC3","by":"ran","how":"add 4 of stock 2 -> refused \"Only 2 of Filter drier in stock.\"; stock unchanged (node check)"}
+{"type":"step_done","step":"T06"}

@@ -160,6 +160,41 @@ export const defaultDictionary = {
   "calendar.emptyTitle": "No jobs booked",
   "calendar.empty": "No jobs booked this week.",
 
+  "common.remove": "Remove",
+
+  "myJobs.title": "My jobs",
+  "myJobs.today": "Today",
+  "myJobs.all": "All my jobs",
+  "myJobs.emptyTitle": "No jobs",
+  "myJobs.empty": "No jobs assigned to you right now.",
+  "myJobs.start": "Start job",
+  "myJobs.done": "Done",
+  "myJobs.waiting": "Waiting for parts",
+  "myJobs.workDone": "Work done",
+  "myJobs.checklistIncomplete": "Tick all 4 checklist items before finishing.",
+
+  "hours.heading": "Hours",
+  "hours.add": "Log hours",
+  "hours.minutes": "Minutes",
+  "hours.note": "Note",
+  "hours.empty": "No hours logged yet.",
+  "hours.invalid": "Enter whole minutes, 1 to 720.",
+
+  "partsUsed.heading": "Parts used",
+  "partsUsed.add": "Add part",
+  "partsUsed.part": "Part",
+  "partsUsed.pickPart": "Pick a part",
+  "partsUsed.quantity": "Quantity",
+  "partsUsed.empty": "No parts used yet.",
+  "partsUsed.qtyInvalid": "Enter a whole quantity, 1 or more.",
+
+  "notes.heading": "Notes",
+  "notes.add": "Add note",
+  "notes.text": "Note",
+  "notes.empty": "No notes yet.",
+  "notes.emptyError": "Write a note first.",
+  "notes.tooLong": "Use 1000 characters or fewer.",
+
 
   "parts.title": "Parts",
   "parts.subtitle": "Stock on hand, reorder levels and prices.",

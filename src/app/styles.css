@@ -451,3 +451,37 @@ button { cursor: pointer; font: inherit; }
 .ff-cal-flag { width: 8px; height: 8px; border-radius: 999px; background: hsl(var(--destructive)); margin-left: auto; flex: none; }
 .ff-calendar-unassigned h2 { font-size: var(--text-h3); margin: 0 0 8px; }
 .ff-unassigned-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+
+/* My jobs phone page */
+.ff-phone { max-width: 640px; margin-inline: auto; }
+.ff-job-cards { display: grid; gap: 10px; }
+.ff-job-card { text-align: left; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 6px; cursor: pointer; font: inherit; }
+.ff-job-card:hover { border-color: hsl(var(--foreground) / 0.35); }
+.ff-job-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ff-job-card-title { font-weight: 600; }
+.ff-job-card-customer { margin: 0; font-size: 13px; }
+.ff-job-card-foot { display: flex; align-items: center; justify-content: space-between; font-size: 13px; }
+.ff-job-facts { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 10px 0 14px; color: hsl(var(--muted-foreground)); font-size: 13px; }
+.ff-phone-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.ff-phone-actions .ds-btn { flex: 1 1 auto; }
+.ff-checklist { display: grid; gap: 4px; border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: 12px; margin-bottom: 18px; background: hsl(var(--card)); }
+.ff-checkrow { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
+.ff-checkrow .is-done { text-decoration: line-through; color: hsl(var(--muted-foreground)); }
+.ff-check-by { margin-left: auto; font-size: 12px; }
+.ff-work { display: grid; gap: 14px; }
+.ff-work h2 { font-size: var(--text-h3); margin: 0; }
+.ff-work-block { border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: 12px; background: hsl(var(--card)); display: grid; gap: 10px; }
+.ff-work-head { display: flex; align-items: center; gap: 10px; }
+.ff-work-head h3 { font-size: 14px; margin: 0; }
+.ff-work-total { margin-left: auto; font-weight: 600; }
+.ff-work-head .ds-btn { margin-left: auto; }
+.ff-work-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ff-work-list > li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 8px; border-top: 1px solid hsl(var(--border)); font-size: 13px; }
+.ff-work-list > li:first-child { border-top: 0; padding-top: 0; }
+.ff-row-end { display: inline-flex; align-items: center; gap: 8px; }
+.ff-small { font-size: 12px; }
+.ff-inline-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+.ff-inline-form .ds-field { flex: 1 1 140px; }
+.ff-qty { flex: 0 0 90px !important; }
+.ff-grow { flex: 1 1 200px !important; }
+.ff-inline-form .ds-textarea { min-height: 60px; }

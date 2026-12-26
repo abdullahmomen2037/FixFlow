@@ -17,6 +17,8 @@ import { JobDetailScreen } from "../../features/jobs/JobDetailScreen";
 import { NewJobScreen } from "../../features/jobs/NewJobScreen";
 import { DispatchScreen } from "../../features/jobs/DispatchScreen";
 import { CalendarScreen } from "../../features/jobs/CalendarScreen";
+import { MyJobsScreen } from "../../features/jobs/MyJobsScreen";
+import { MyJobDetailScreen } from "../../features/jobs/MyJobDetailScreen";
 import { PartsScreen } from "../../features/parts/PartsScreen";
 
 type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
@@ -29,6 +31,8 @@ const ROUTES: RouteDef[] = [
   { path: "/jobs", node: (nav) => <JobsScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/dispatch", node: (nav) => <DispatchScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/calendar", node: (nav) => <CalendarScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/my-jobs", node: (nav) => <MyJobsScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/my-jobs/:id", node: (nav) => <MyJobDetailScreen jobId={segmentAfter("/my-jobs/")} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/jobs/new", node: (nav) => <NewJobScreen onNavigate={nav} />, roles: ["dispatcher", "manager"] },
   { path: "/jobs/:id", node: (nav) => <JobDetailScreen jobId={jobIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
 ];
@@ -115,6 +119,10 @@ function jobIdFromPath(): string {
 
 function customerIdFromPath(): string {
   return decodeURIComponent(window.location.pathname.replace(/^\/customers\//, ""));
+}
+
+function segmentAfter(prefix: string): string {
+  return decodeURIComponent(window.location.pathname.replace(new RegExp(`^${prefix}`), ""));
 }
 
 function matchRoute(path: string): RouteDef | undefined {

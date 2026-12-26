@@ -35,8 +35,8 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Week calendar per technician with overlap warning (blocks-data-gateway-crud)
 
 ## T06 My jobs phone page with hours, parts and notes
-- [ ] My jobs list and job details with checklist (blocks-data-gateway-crud)
-- [ ] Log hours, add parts used, add notes (blocks-data-gateway-crud)
+- [x] My jobs list and job details with checklist (blocks-data-gateway-crud)
+- [x] Log hours, add parts used, add notes (blocks-data-gateway-crud)
 
 ## T07 Invoices from done jobs, printable and paid
 - [ ] Create invoice from a Done job (blocks-data-gateway-crud)
