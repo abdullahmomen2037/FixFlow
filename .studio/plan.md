@@ -1,11 +1,25 @@
-# Plan 2 · Fix sign-in: openid scope and redirect addresses
+# Plan 3 · Real names and page names in the app frame
 
-The registration behind sign-in had no scope, so the hosted page turns everyone away with "scope must include 'openid'". It keeps its existing id and redirect addresses, with https://pbshha-exjcj.dev.slsblx.com/login/callback among them. It stays the identity provider and allows openid, profile and offline_access. Only the registration changes; no app page changes.
+The frame shows the signed-in person's real name, initials and role instead of Mira Hald, highlights the page they are on instead of always Dispatch, names the current page in the header instead of JOBS, counts real open jobs in the Jobs badge with no badge when unknown, and lists only the menu items their role may open. The dashboard shows an error with Retry, not zeros.
+
+**What this plan does**
+- Changes DB-01 Manager dashboard
+- Adds AC-03 The app frame shows who is signed in
+
+**Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
+- DB-01 Manager dashboard
+  - sign-in: Shows the dashboard to signed-in staff.
+  - roles: Technicians cannot open the dashboard; dispatchers miss the technician chart.
+  - records: Works out every figure and chart from jobs and invoices.
+- AC-03 The app frame shows who is signed in
+  - sign-in: Knows which person is signed in, for their name, initials and role.
+  - roles: Decides which menu items each person sees.
+  - records: Counts the open jobs for the badge beside Jobs.
 
 **Build steps**
-- [ ] **T10 Fix sign-in: openid scope and redirect addresses** — Sign in fails on the live app and in the preview with: scope must include 'openid'. Cause: this app's sign-in client 7588e5e7-cf6a-4762-be24-6f88026bb478 was registered without a scope, so its allowedScopes is only offline_access. Please fix only that. 1) Read the client with: blocks auth oidc-clients get 7588e5e7-cf6a-4762-be24-6f88026bb478 --json. 2) Update that same client using --item-id with --scope "openid profile" and --allowed-scopes openid,profile,offline_access, public client type, PKCE required, auto redirect on, still registered as identity provider. Keep every redirect address it has now, and make sure https://pbshha-exjcj.dev.slsblx.com/login/callback is one of them. 3) Read it again and tell me the final scopes and redirect addresses. Do not create a new client and do not change any app code. Done when The app does what the owner asked: Sign in fails on the live app and in the preview with: scope must include 'openid'. Cause: this app's sign-in client 7588e5e7-cf6a-4762-be24-6f88026bb478 was registered without a scope, so its allowedScopes is only offline_access. Please fix only that. 1) Read the client with: blocks auth oidc-clients get 7588e5e7-cf6a-4762-be24-6f88026bb478 --json. 2) Update th…
+- [ ] **T11 Real names and page names in the app frame** — Covers DB-01 (Manager dashboard), AC-03 (The app frame shows who is signed in). Done when The app does what the owner asked: The app frame shows the design's placeholder values on every signed-in page. Please fix these in the shared shell (SidebarPart, HeaderPart, AppShell) and remove the hard-coded defaults: 1) The bottom of the sidebar always says Mira Hald, Manager, MH; show the signed-in person's real name, initials and app role. 2) Dispatch is always the highlighted menu item; hi…
 
-Build now: T10
+Build now: T11
 
 ## The project
 

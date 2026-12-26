@@ -1,18 +1,45 @@
 {
-  "plan": 2,
-  "title": "Fix sign-in: openid scope and redirect addresses",
+  "plan": 3,
+  "title": "Real names and page names in the app frame",
   "buildNow": [
-    "T10"
+    "T11"
   ],
   "steps": [
     {
-      "key": "T10",
-      "title": "Fix sign-in: openid scope and redirect addresses",
-      "covers": [],
+      "key": "T11",
+      "title": "Real names and page names in the app frame",
+      "covers": [
+        "DB-01",
+        "AC-03"
+      ],
       "redraws": null,
-      "doneWhen": "The app does what the owner asked: Sign in fails on the live app and in the preview with: scope must include \u0027openid\u0027. Cause: this app\u0027s sign-in client 7588e5e7-cf6a-4762-be24-6f88026bb478 was registered without a scope, so its allowedScopes is only offline_access. Please fix only that. 1) Read the client with: blocks auth oidc-clients get 7588e5e7-cf6a-4762-be24-6f88026bb478 --json. 2) Update th\u2026",
+      "doneWhen": "The app does what the owner asked: The app frame shows the design\u0027s placeholder values on every signed-in page. Please fix these in the shared shell (SidebarPart, HeaderPart, AppShell) and remove the hard-coded defaults: 1) The bottom of the sidebar always says Mira Hald, Manager, MH; show the signed-in person\u0027s real name, initials and app role. 2) Dispatch is always the highlighted menu item; hi\u2026",
       "built": false
     }
   ],
-  "features": []
+  "features": [
+    {
+      "key": "DB-01",
+      "name": "Manager dashboard",
+      "area": "Dashboard",
+      "change": "change",
+      "checks": [
+        "DB-01 AC1",
+        "DB-01 AC2",
+        "DB-01 AC3",
+        "DB-01 AC4"
+      ]
+    },
+    {
+      "key": "AC-03",
+      "name": "The app frame shows who is signed in",
+      "area": "Getting in",
+      "change": "add",
+      "checks": [
+        "AC-03 AC1",
+        "AC-03 AC2",
+        "AC-03 AC3"
+      ]
+    }
+  ]
 }
