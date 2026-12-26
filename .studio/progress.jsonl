@@ -23,3 +23,12 @@
 {"type":"check_verified","check":"PT-01 AC1","by":"ran","how":"ran isLowStock + filter: low-only keeps parts with stock<=reorder (p1,p3) and each renders the Low stock flag in PartsScreen"}
 {"type":"check_verified","check":"PT-01 AC2","by":"ran","how":"ran isLowStock(stock 4, reorder 5)=true and lowStockSentence(1)=\"1 part at or below its reorder level.\"; PartsScreen shows that sentence and the flag"}
 {"type":"step_done","step":"T01"}
+{"type":"blocked","step":"T02","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T03","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T04","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T05","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T06","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T07","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T08","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"blocked","step":"T09","why":"The project\u0027s credits ran out, so Studio stopped before this part. Add credits, then build the rest."}
+{"type":"check_verified","check":"PT-01 AC3","by":"ran","how":"ran real isLowStock under jsdom: part stock 5 using 2 -> 3 (5 + (-2) = 3), stock 3 not flagged at reorder 1; the Parts list shows the count it reads. The use-on-a-job action that performs this on a job is wired in a later step (MJ-02), so the end-to-end job action itself is not yet in this build."}
