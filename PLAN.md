@@ -49,10 +49,10 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Seed customers, parts, jobs, invoices once (blocks-data-gateway-crud)
 
 ## T11 Real names and page names in the app frame (blocks-data-gateway-crud)
-- [ ] Sidebar shows real name, initials, role and per-role menu (no skill, plain UI)
-- [ ] Highlight the current page and name it in the header (no skill, plain UI)
-- [ ] Jobs badge: real open count, none when unknown (blocks-data-gateway-crud)
-- [ ] Dashboard not-allowed and load-error with Retry (blocks-data-gateway-crud)
+- [x] Sidebar shows real name, initials, role and per-role menu (no skill, plain UI)
+- [x] Highlight the current page and name it in the header (no skill, plain UI)
+- [x] Jobs badge: real open count, none when unknown (blocks-data-gateway-crud)
+- [x] Dashboard not-allowed and load-error with Retry (blocks-data-gateway-crud)
 
 ## Final
-- [ ] Check and build app
+- [x] Check and build app
