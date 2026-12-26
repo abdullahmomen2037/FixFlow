@@ -23,36 +23,8 @@ export function DashboardScreen({ situation = "normal", onNavigate }: { situatio
           <SidebarPart onNavigate={onNavigate} />
           <div className="ds-shell-main">
             <HeaderPart onNavigate={onNavigate} />
-            <div className="tally-top">
-              <span className="tally-crumbs">Overview · <b>Dashboard</b></span>
-              <div className="ds-theme-switch" role="group" aria-label="Colour mode">
-                <button className="ds-active" aria-label="Light">
-                  {" "}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
-                    <circle cx="12" cy="12" r="4" />
-                    <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.5 1.5M18 18l1.5 1.5M4.5 19.5 6 18M18 6l1.5-1.5" />
-                  </svg>
-                  {" "}
-                </button>
-                {" "}
-                <button aria-label="Dark">
-                  {" "}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
-                    <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
-                  </svg>
-                  {" "}
-                </button>
-                {" "}
-                <button aria-label="Auto">
-                  {" "}
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
-                    <circle cx="12" cy="12" r="8" />
-                    <path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor" />
-                  </svg>
-                  {" "}
-                </button>
-              </div>
-            </div>
+            <div className="tally-rule" />
+            <div className="tally-crumbs">Overview · <b>Dashboard</b></div>
             {situation === "not-allowed" ? (
               <section data-state="not-allowed">
                 <div className="ds-page" style={{ paddingTop: "calc(48px * var(--space-scale, 1))" }}>

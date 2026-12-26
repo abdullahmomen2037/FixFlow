@@ -67,9 +67,6 @@ FixFlow gives the repair company one place for customers, their equipment, every
 - The app is in English, and this version has no customer portal, no emails and no photo attachments on jobs.
 
 **What it must do**: each is checked when it is built.
-- CU-01 AC1: When a dispatcher types "north" in **Search** on **Customers**, the list shows only customers whose name, contact, phone or email contains "north".
-- CU-01 AC2: When a dispatcher taps **Save** with **Name** empty on **Add customer**, they see "Give the customer a name."
-- CU-01 AC3: When a technician opens **Customers**, they see only the customers of jobs assigned to them.
 - CU-02 AC1: When a dispatcher opens the customer page for a customer with 2 sites and 3 pieces of equipment, they see both sites and all 3 pieces of equipment, and the job history lists jobs newest first.
 - CU-02 AC2: When a dispatcher taps **Save** on **Add site** with **Site name** empty, they see "Give the site a name."
 - CU-02 AC3: When a dispatcher adds equipment of type Lift, the customer's **Equipment** list shows it under the site it was added to.
@@ -91,9 +88,6 @@ FixFlow gives the repair company one place for customers, their equipment, every
 - MJ-02 AC1: When a technician logs 90 minutes on a job that already has 60, the job shows **2h 30m** of work.
 - MJ-02 AC2: When a technician adds 2 of a part with stock 5, the part shows stock 3 and the job lists 2 at the part's price.
 - MJ-02 AC3: When a technician adds 4 of a part with stock 2, they see "Only 2 of Filter drier in stock." and the stock stays 2.
-- PT-01 AC1: When a dispatcher opens **Parts** and ticks **Low stock only**, the list shows only parts whose stock count is at or below their reorder level, each with a **Low stock** flag.
-- PT-01 AC2: When a dispatcher saves a part with stock count 4 and reorder level 5, the list flags it **Low stock** and the screen reads "1 part at or below its reorder level."
-- PT-01 AC3: When a technician uses 2 of a part with stock 5 on a job, the **Parts** list shows stock 3.
 - IN-01 AC1: When a dispatcher taps **Create invoice** on a Done job with 2 hours logged and 1 part at 20.00, the invoice shows labour 90.00, parts 20.00, subtotal 110.00, tax 22.00 and total 132.00.
 - IN-01 AC2: When a dispatcher opens a job at In progress, they see "Invoice after the job is Done." and no **Create invoice** button.
 - IN-01 AC3: When a dispatcher taps **Save invoice**, the job's status reads **Invoiced** and the invoice number is the next in order.
@@ -103,15 +97,11 @@ FixFlow gives the repair company one place for customers, their equipment, every
 - DB-01 AC1: When a manager picks last month in the **Date range** filter, every figure and chart on the dashboard changes to that month only.
 - DB-01 AC2: When a manager opens the dashboard with 4 jobs past their due date and not Done or Invoiced, the **Overdue jobs** figure reads 4.
 - DB-01 AC3: When a technician opens the address of the dashboard, they see "This page is for managers."
-- AC-01 AC1: When a visitor opens the app signed out, they see **Sign in** and no way to create an account.
-- AC-01 AC2: When a technician signs in, they land on **My jobs**.
-- AC-01 AC3: When a signed-in person with no role of this app opens it, they see "FixFlow is for invited people. Ask your manager for access."
 - AC-02 AC1: When a dispatcher opens **Jobs** for the first time, they see 12 jobs across all six statuses, at least one Urgent and at least one past its due date.
 - AC-02 AC2: When a manager opens **Dashboard** for the first time, **Revenue by month** shows bars for the last 6 months from the 3 sample invoices.
 - AC-02 AC3: When a dispatcher opens **Parts**, 3 parts carry a **Low stock** flag.
 
 **What this plan does**
-- Adds CU-01 Customer list with search
 - Adds CU-02 Customer page with sites, equipment and job history
 - Adds JB-01 Add and edit a job
 - Adds JB-02 Job status moves and timeline
@@ -119,18 +109,12 @@ FixFlow gives the repair company one place for customers, their equipment, every
 - Adds DS-02 Weekly calendar per technician
 - Adds MJ-01 My jobs on a phone
 - Adds MJ-02 Log hours, parts used and notes on a job
-- Adds PT-01 Parts inventory
 - Adds IN-01 Create an invoice from a finished job
 - Adds IN-02 Invoice list, printable page and paid status
 - Adds DB-01 Manager dashboard
-- Adds AC-01 Sign in and out
 - Adds AC-02 Sample data on first open
 
 **Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
-- CU-01 Customer list with search
-  - sign-in: Staff sign in on the hosted sign-in page before seeing customers.
-  - roles: Technicians see only their own customers; dispatchers and managers see all.
-  - records: Keeps the customer list and the contact details on it.
 - CU-02 Customer page with sites, equipment and job history
   - sign-in: Staff sign in before seeing customer pages.
   - roles: Only dispatchers and managers add sites and equipment.
@@ -159,10 +143,6 @@ FixFlow gives the repair company one place for customers, their equipment, every
   - sign-in: Every hour, part and note is kept with who recorded it.
   - roles: Technicians only touch their own jobs.
   - records: Keeps the hours, parts used and notes on each job.
-- PT-01 Parts inventory
-  - sign-in: Every stock adjustment keeps the name of the person who made it.
-  - roles: Only dispatchers and managers change stock and prices.
-  - records: Keeps the part list, the stock counts and the stock history.
 - IN-01 Create an invoice from a finished job
   - sign-in: Every invoice keeps who created it and who marked it paid.
   - roles: Only dispatchers and managers create invoices.
@@ -175,14 +155,11 @@ FixFlow gives the repair company one place for customers, their equipment, every
   - sign-in: Shows the dashboard to signed-in staff.
   - roles: Technicians cannot open the dashboard; dispatchers miss the technician chart.
   - records: Works out every figure and chart from jobs and invoices.
-- AC-01 Sign in and out
-  - sign-in: People sign in on the hosted sign-in page and come back signed in.
-  - roles: Only Dispatcher, Technician and Manager open the app.
 - AC-02 Sample data on first open
   - records: Fills the app's records with a realistic first week so no screen is empty.
 
 **Build steps**
-- [ ] **T01 Sign in, roles and the customers list** — Covers AC-01 (Sign in and out), CU-01 (Customer list with search), PT-01 (Parts inventory). Done when AC-01 AC1–AC3, CU-01 AC1–AC3 and PT-01 AC1–AC2 hold
+- [x] **T01 Sign in, roles and the customers list** — Covers AC-01 (Sign in and out), CU-01 (Customer list with search), PT-01 (Parts inventory). Done when AC-01 AC1–AC3, CU-01 AC1–AC3 and PT-01 AC1–AC2 hold
 - [ ] **T02 The customer page with sites, equipment and job history** — Covers CU-02 (Customer page with sites, equipment and job history). Done when CU-02 AC1–AC3 hold
 - [ ] **T03 Adding jobs and listing them** — Covers JB-01 (Add and edit a job). Done when JB-01 AC1–AC3 hold
 - [ ] **T04 Status moves and the job timeline** — Covers JB-02 (Job status moves and timeline). Done when JB-02 AC1–AC3 hold
@@ -192,4 +169,26 @@ FixFlow gives the repair company one place for customers, their equipment, every
 - [ ] **T08 The manager dashboard** — Covers DB-01 (Manager dashboard). Done when DB-01 AC1–AC3 hold
 - [ ] **T09 Sample data so every screen is alive** — Covers AC-02 (Sample data on first open). Done when AC-02 AC1–AC3 hold
 
-This run builds T01, T02, T03, T04, T05, T06, T07, T08, T09, one step at a time: Studio gives you each step when the one before it is done.
+This run builds T02, T03, T04, T05, T06, T07, T08, T09, one step at a time: Studio gives you each step when the one before it is done.
+
+## The project
+
+This app is one of 1 in this project; they share sign-in, roles, record types (Data schemas), files and translations.
+
+Reuse these record types; never create a second one under a similar name, and never change one another app keeps (push only the schemas this plan owns):
+- ChecklistItem (kept by this app): jobId, label, ticked, position, tickedByName
+- Customer (kept by this app): name, contactName, phone, email, notes
+- Equipment (kept by this app): name, equipType, makeModel, serialNumber, siteId, customerId
+- HoursEntry (kept by this app): jobId, minutes, note, loggedByName
+- Invoice (kept by this app): number, jobId, jobTitle, customerId, customerName, labourHours, hourlyRate, subtotal, taxRate, taxAmount and 6 more
+- InvoiceLine (kept by this app): invoiceId, description, quantity, unitPrice, position
+- Job (kept by this app): title, customerId, customerName, equipmentId, equipmentName, priority, dueDate, scheduledStart, durationMinutes, technicianId and 3 more
+- Note (kept by this app): jobId, text, authorName
+- Part (kept by this app): name, stockCount, reorderLevel, price
+- PartUsed (kept by this app): jobId, partId, partName, quantity, unitPrice, addedByName
+- Site (kept by this app): siteName, address, customerId
+- StockChange (kept by this app): partId, delta, reason, changedByName
+- TimelineEntry (kept by this app): jobId, kind, text, actorName
+
+
+Roles in the project: System User. Reuse them by name; don't create a second Organiser or an Admin beside an Administrator.

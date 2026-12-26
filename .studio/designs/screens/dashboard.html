@@ -13,9 +13,9 @@
   .tally-me .ds-user-role { font-size: 11px; font-family: var(--font-sans); }
   .tally-me .ds-btn { justify-content: flex-start; }
 
-  .tally-top { display: flex; align-items: center; gap: calc(12px * var(--space-scale, 1)); height: 52px; padding: 0 calc(24px * var(--space-scale, 1)); border-bottom: 3px solid hsl(var(--foreground)); background: hsl(var(--card)); }
-  .tally-top .ds-theme-switch { margin-left: auto; }
-  .tally-crumbs { font-family: var(--font-sans); font-size: 12px; color: hsl(var(--muted-foreground)); }
+  /* the 3px rule under the top bar, alone on its own row */
+  .tally-rule { height: 3px; background: hsl(var(--foreground)); }
+  .tally-crumbs { font-family: var(--font-sans); font-size: 12px; color: hsl(var(--muted-foreground)); padding: calc(10px * var(--space-scale, 1)) calc(24px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
   .tally-crumbs b { color: hsl(var(--foreground)); font-weight: 600; }
 
   /* the one ruled figure row */
@@ -31,13 +31,13 @@
   /* charts */
   .tally-charts { display: grid; grid-template-columns: 1.35fr 1fr; gap: calc(24px * var(--space-scale, 1)); margin-top: calc(24px * var(--space-scale, 1)); }
   .tally-panel { border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); }
-  .tally-panel-head { display: flex; align-items: baseline; gap: calc(8px * var(--space-scale, 1)); }
+  .tally-panel-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: calc(8px * var(--space-scale, 1)); }
   .tally-panel-head h2 { font-family: var(--font-heading); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
   .tally-panel-head .tally-sub { font-family: var(--font-sans); font-size: 11px; color: hsl(var(--muted-foreground)); }
   .tally-panel-head .ds-spacer { flex: 1; }
   .tally-panel-head a { font-family: var(--font-sans); font-size: 12px; }
 
-  .tally-bars { display: grid; grid-template-columns: repeat(6, 1fr); align-items: end; gap: calc(12px * var(--space-scale, 1)); height: 150px; margin-top: calc(20px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--foreground)); }
+  .tally-bars { display: grid; grid-template-columns: repeat(6, 1fr); align-items: end; gap: calc(12px * var(--space-scale, 1)); height: 150px; margin-top: calc(32px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--foreground)); }
   .tally-bar { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
   .tally-bar i { display: block; width: 100%; max-width: 44px; background: hsl(var(--primary)); border-radius: 2px 2px 0 0; }
   .tally-bar.last i { background: hsl(var(--muted-foreground)); }
@@ -65,7 +65,7 @@
     .tally-figs { grid-template-columns: repeat(2, 1fr); }
     .tally-fig:nth-child(3) { border-left: 0; }
     .tally-fig:nth-child(n+3) { border-top: 1px solid hsl(var(--border)); }
-    .tally-top { padding: 0 calc(16px * var(--space-scale, 1)); }
+    .tally-crumbs { padding: calc(10px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); }
   }
   @media (max-width: 560px) {
     .tally-figs { grid-template-columns: 1fr; }
@@ -78,21 +78,8 @@
     <div data-part="sidebar" data-eid="e3"></div>
     <div class="ds-shell-main" data-eid="e4">
       <div data-part="header" data-eid="e5"></div>
-
-      <div class="tally-top" data-eid="e6">
-        <span class="tally-crumbs" data-eid="e7">Overview · <b>Dashboard</b></span>
-        <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e8">
-          <button class="ds-active" aria-label="Light" data-eid="e9">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.5 1.5M18 18l1.5 1.5M4.5 19.5 6 18M18 6l1.5-1.5"/></svg>
-          </button>
-          <button aria-label="Dark" data-eid="e10">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
-          </button>
-          <button aria-label="Auto" data-eid="e11">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg>
-          </button>
-        </div>
-      </div>
+      <div class="tally-rule" data-eid="e6"></div>
+      <div class="tally-crumbs" data-eid="e7">Overview · <b>Dashboard</b></div>
 
       <div data-eid="content">
         <div class="ds-page" style="padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(48px * var(--space-scale, 1))" data-eid="e12">

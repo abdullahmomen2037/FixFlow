@@ -2,7 +2,6 @@
   "plan": 1,
   "title": "First version",
   "buildNow": [
-    "T01",
     "T02",
     "T03",
     "T04",
@@ -23,7 +22,7 @@
       ],
       "redraws": null,
       "doneWhen": "AC-01 AC1\u2013AC3, CU-01 AC1\u2013AC3 and PT-01 AC1\u2013AC2 hold",
-      "built": false
+      "built": true
     },
     {
       "key": "T02",
@@ -111,17 +110,6 @@
   ],
   "features": [
     {
-      "key": "CU-01",
-      "name": "Customer list with search",
-      "area": "Customers",
-      "change": "add",
-      "checks": [
-        "CU-01 AC1",
-        "CU-01 AC2",
-        "CU-01 AC3"
-      ]
-    },
-    {
       "key": "CU-02",
       "name": "Customer page with sites, equipment and job history",
       "area": "Customers",
@@ -199,17 +187,6 @@
       ]
     },
     {
-      "key": "PT-01",
-      "name": "Parts inventory",
-      "area": "Parts",
-      "change": "add",
-      "checks": [
-        "PT-01 AC1",
-        "PT-01 AC2",
-        "PT-01 AC3"
-      ]
-    },
-    {
       "key": "IN-01",
       "name": "Create an invoice from a finished job",
       "area": "Invoices",
@@ -240,17 +217,6 @@
         "DB-01 AC1",
         "DB-01 AC2",
         "DB-01 AC3"
-      ]
-    },
-    {
-      "key": "AC-01",
-      "name": "Sign in and out",
-      "area": "Getting in",
-      "change": "add",
-      "checks": [
-        "AC-01 AC1",
-        "AC-01 AC2",
-        "AC-01 AC3"
       ]
     },
     {
