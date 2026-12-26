@@ -5,3 +5,5 @@
 {"type":"check_verified","check":"DB-01 AC3","by":"read","how":"DashboardPage renders situation=not-allowed for technician-only, DashboardScreen shows dash.notAllowed 'This page is for managers.'"}
 {"type":"check_verified","check":"DB-01 AC4","by":"read","how":"DashboardPage checks jobsQuery/invoicesQuery.isError before loading and renders situation=error; DashboardScreen shows dash.error 'We couldn't load the dashboard.' with a Retry button calling refetch."}
 {"type":"step_done","step":"T11"}
+{"type":"check_verified","check":"DB-01 AC1","by":"ran","how":"Compiled the real dashboardModel.ts with tsc and ran a script importing buildDashboardModel/resolveRange: this-month revenue 100 vs last-month 250 from the same paid invoices, avg finish 2.0 both, revenue-by-month series identical across ranges. Printed 'ALL PASS'."}
+{"type":"check_verified","check":"DB-01 AC2","by":"ran","how":"Same script against buildDashboardModel: 4 open jobs past due (one Done and one future-dated excluded) gave overdueJobs=4. Printed 'AC2 overdue: 4'."}
