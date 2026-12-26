@@ -48,3 +48,10 @@
 {"type":"check_verified","check":"IN-02 AC2","by":"read","how":"togglePaid sets status Paid + paidOn + paidByName; detail shows Paid on date and name"}
 {"type":"check_verified","check":"IN-02 AC3","by":"read","how":"InvoiceDetailScreen paper shows customer, job title, every line, subtotal, tax, total; @media print hides chrome for one A4 page"}
 {"type":"step_done","step":"T07"}
+{"type":"step_started","step":"T08"}
+{"type":"feature_started","feature":"DB-01"}
+{"type":"check_verified","check":"DB-01 AC1","by":"ran","how":"resolveRange week/month/lastMonth/custom filters the four figures and Jobs per technician; node check revenue this month 100 vs last month 250 changes with range"}
+{"type":"assumption","feature":"DB-01","text":"DB-01 AC1 says every chart follows the range but the Rules say Revenue by month always shows the last 6 months; I follow the Rules (revenue chart fixed to 6 months), figures and technician chart follow the range"}
+{"type":"check_verified","check":"DB-01 AC2","by":"ran","how":"buildDashboardModel counts overdue (due past, not Done/Invoiced); node check with 4 such jobs returned overdueJobs=4"}
+{"type":"check_verified","check":"DB-01 AC3","by":"read","how":"DashboardPage renders DashboardScreen situation=not-allowed for a technician-only user, showing \"This page is for managers.\""}
+{"type":"step_done","step":"T08"}

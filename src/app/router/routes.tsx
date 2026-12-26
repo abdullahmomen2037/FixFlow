@@ -22,12 +22,14 @@ import { MyJobDetailScreen } from "../../features/jobs/MyJobDetailScreen";
 import { InvoicesScreen } from "../../features/invoices/InvoicesScreen";
 import { InvoiceDetailScreen } from "../../features/invoices/InvoiceDetailScreen";
 import { CreateInvoiceScreen } from "../../features/invoices/CreateInvoiceScreen";
+import { DashboardPage } from "../../features/dashboard/DashboardPage";
 import { PartsScreen } from "../../features/parts/PartsScreen";
 
-type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
+type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[]; bare?: boolean };
 
 const ROUTES: RouteDef[] = [
   { path: "/", node: () => <HomeRedirect /> },
+  { path: "/dashboard", node: (nav) => <DashboardPage onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"], bare: true },
   { path: "/customers", node: (nav) => <CustomersScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/customers/:id", node: (nav) => <CustomerDetailScreen customerId={customerIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/parts", node: () => <PartsScreen />, roles: ["dispatcher", "manager", "technician"] },
@@ -110,6 +112,10 @@ function GuardedPage({ path, search, navigate }: { path: string; search: string;
 
   if (route.roles && !route.roles.some((role) => roles.includes(role))) {
     return <NotAllowedPage />;
+  }
+
+  if (route.bare) {
+    return <>{route.node(navigate)}</>;
   }
 
   return (

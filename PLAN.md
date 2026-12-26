@@ -43,7 +43,7 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Invoice list, printable page and paid status (blocks-data-gateway-crud)
 
 ## T08 Manager dashboard
-- [ ] Dashboard figures, charts and date range (blocks-data-gateway-crud)
+- [x] Dashboard figures, charts and date range (blocks-data-gateway-crud)
 
 ## T09 Sample data so every screen is alive
 - [ ] Seed customers, parts, jobs, invoices once (blocks-data-gateway-crud)
