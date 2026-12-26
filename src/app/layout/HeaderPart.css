@@ -1,0 +1,10 @@
+/* Ported by Studio from the agreed design .studio/designs/parts/header.html: its own CSS, as drawn, applied only inside
+   this shared part. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-part-header) {
+  .ff-header { background: hsl(var(--card)); }
+  .ff-header .ds-bar { display: flex; align-items: center; gap: calc(12px * var(--space-scale, 1)); padding-top: calc(10px * var(--space-scale, 1)); padding-bottom: calc(10px * var(--space-scale, 1)); }
+  .ff-header-rule { border-bottom: 3px solid hsl(var(--foreground)); }
+  .ff-header-crumb { font-family: var(--font-mono, ui-monospace, monospace); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground)); white-space: nowrap; }
+  .ff-header .ds-brand-text { font-family: var(--font-heading); font-weight: 700; letter-spacing: -0.02em; }
+  @media (max-width: 900px) { .ff-header-crumb { display: none; } }
+}

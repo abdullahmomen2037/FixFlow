@@ -1,0 +1,78 @@
+/* Ported by Studio from the agreed design .studio/designs/screens/dashboard.html: its own CSS, as drawn, applied only inside
+   this screen. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-screen-dashboard) {
+  /* Tally: black ink, mono figures, table first */
+  .tally-shell { display: grid; grid-template-columns: 216px 1fr; min-height: 100vh; background: hsl(var(--background)); }
+  .tally-side { display: flex; flex-direction: column; gap: 0; border-right: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+  .tally-brand { display: flex; align-items: center; gap: 8px; padding: calc(16px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--border)); font-family: var(--font-heading); font-weight: 700; letter-spacing: -0.02em; font-size: 15px; }
+  .tally-mark { width: 22px; height: 22px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); display: grid; place-items: center; font-size: 11px; font-weight: 700; font-family: var(--font-heading); flex: none; }
+  .tally-side .ds-nav { flex-direction: column; align-items: stretch; padding: calc(12px * var(--space-scale, 1)) 0; gap: 2px; }
+  .tally-side .ds-nav-item { padding: calc(8px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); border-radius: 0; border-left: 2px solid transparent; font-size: 13px; }
+  .tally-side .ds-nav-item.ds-active { background: hsl(var(--muted)); border-left-color: hsl(var(--primary)); font-weight: 600; }
+  .tally-side .ds-nav-item svg { width: 16px; height: 16px; opacity: 0.75; }
+  .tally-me { margin-top: auto; display: flex; flex-direction: column; gap: calc(8px * var(--space-scale, 1)); padding: calc(12px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); border-top: 1px solid hsl(var(--border)); }
+  .tally-me .ds-user-name { font-size: 13px; }
+  .tally-me .ds-user-role { font-size: 11px; font-family: var(--font-sans); }
+  .tally-me .ds-btn { justify-content: flex-start; }
+
+  .tally-top { display: flex; align-items: center; gap: calc(12px * var(--space-scale, 1)); height: 52px; padding: 0 calc(24px * var(--space-scale, 1)); border-bottom: 3px solid hsl(var(--foreground)); background: hsl(var(--card)); }
+  .tally-top .ds-theme-switch { margin-left: auto; }
+  .tally-crumbs { font-family: var(--font-sans); font-size: 12px; color: hsl(var(--muted-foreground)); }
+  .tally-crumbs b { color: hsl(var(--foreground)); font-weight: 600; }
+
+  /* the one ruled figure row */
+  .tally-figs { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); margin-top: calc(24px * var(--space-scale, 1)); }
+  .tally-fig { padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); border-left: 1px solid hsl(var(--border)); display: flex; flex-direction: column; gap: calc(4px * var(--space-scale, 1)); }
+  .tally-fig:first-child { border-left: 0; }
+  .tally-fig-label { font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: hsl(var(--muted-foreground)); }
+  .tally-fig-value { font-family: var(--font-heading); font-size: 32px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .tally-fig-unit { font-size: 14px; font-weight: 500; color: hsl(var(--muted-foreground)); margin-left: 2px; letter-spacing: 0; }
+  .tally-fig-note { font-family: var(--font-sans); font-size: 12px; color: hsl(var(--muted-foreground)); }
+  .tally-fig-note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+  /* charts */
+  .tally-charts { display: grid; grid-template-columns: 1.35fr 1fr; gap: calc(24px * var(--space-scale, 1)); margin-top: calc(24px * var(--space-scale, 1)); }
+  .tally-panel { border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); }
+  .tally-panel-head { display: flex; align-items: baseline; gap: calc(8px * var(--space-scale, 1)); }
+  .tally-panel-head h2 { font-family: var(--font-heading); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+  .tally-panel-head .tally-sub { font-family: var(--font-sans); font-size: 11px; color: hsl(var(--muted-foreground)); }
+  .tally-panel-head .ds-spacer { flex: 1; }
+  .tally-panel-head a { font-family: var(--font-sans); font-size: 12px; }
+
+  .tally-bars { display: grid; grid-template-columns: repeat(6, 1fr); align-items: end; gap: calc(12px * var(--space-scale, 1)); height: 150px; margin-top: calc(20px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--foreground)); }
+  .tally-bar { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .tally-bar i { display: block; width: 100%; max-width: 44px; background: hsl(var(--primary)); border-radius: 2px 2px 0 0; }
+  .tally-bar.last i { background: hsl(var(--muted-foreground)); }
+  .tally-bar .tally-bar-val { position: absolute; top: -18px; font-family: var(--font-sans); font-size: 11px; font-variant-numeric: tabular-nums; color: hsl(var(--muted-foreground)); white-space: nowrap; }
+  .tally-axis { display: grid; grid-template-columns: repeat(6, 1fr); gap: calc(12px * var(--space-scale, 1)); margin-top: calc(6px * var(--space-scale, 1)); }
+  .tally-axis span { text-align: center; font-family: var(--font-sans); font-size: 11px; color: hsl(var(--muted-foreground)); }
+
+  .tally-techs { display: flex; flex-direction: column; gap: calc(12px * var(--space-scale, 1)); margin-top: calc(20px * var(--space-scale, 1)); }
+  .tally-tech { display: grid; grid-template-columns: 96px 1fr 36px; align-items: center; gap: calc(12px * var(--space-scale, 1)); }
+  .tally-tech-name { font-family: var(--font-sans); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tally-tech-track { height: 10px; background: hsl(var(--muted)); border-radius: 2px; overflow: hidden; }
+  .tally-tech-track i { display: block; height: 100%; background: hsl(var(--primary)); border-radius: 2px; }
+  .tally-tech-num { font-family: var(--font-sans); font-size: 13px; font-variant-numeric: tabular-nums; text-align: right; }
+
+  .tally-table-card { margin-top: calc(24px * var(--space-scale, 1)); }
+  .tally-table-card .ds-num { font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+  .tally-mono { font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 1080px) {
+    .tally-charts { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 900px) {
+    .tally-shell { grid-template-columns: 1fr; }
+    .tally-side { display: none; }
+    .tally-figs { grid-template-columns: repeat(2, 1fr); }
+    .tally-fig:nth-child(3) { border-left: 0; }
+    .tally-fig:nth-child(n+3) { border-top: 1px solid hsl(var(--border)); }
+    .tally-top { padding: 0 calc(16px * var(--space-scale, 1)); }
+  }
+  @media (max-width: 560px) {
+    .tally-figs { grid-template-columns: 1fr; }
+    .tally-fig { border-left: 0; }
+    .tally-fig + .tally-fig { border-top: 1px solid hsl(var(--border)); }
+    .tally-fig-value { font-size: 28px; }
+  }
+}

@@ -1,0 +1,10 @@
+/* Ported by Studio from the agreed design .studio/designs/parts/footer.html: its own CSS, as drawn, applied only inside
+   this shared part. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-part-footer) {
+  .ff-footer { border-top: 1px solid hsl(var(--border)); background: hsl(var(--card)); margin-top: auto; }
+  .ff-footer .ds-bar { display: flex; align-items: center; gap: calc(16px * var(--space-scale, 1)); padding-top: calc(12px * var(--space-scale, 1)); padding-bottom: calc(12px * var(--space-scale, 1)); }
+  .ff-footer-brand { display: flex; align-items: center; gap: calc(8px * var(--space-scale, 1)); font-family: var(--font-heading); font-weight: 700; font-size: 14px; letter-spacing: -0.02em; color: hsl(var(--foreground)); }
+  .ff-footer-mark { width: 18px; height: 18px; border-radius: 3px; background: hsl(var(--foreground)); color: hsl(var(--background)); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-mono, ui-monospace, monospace); font-size: 9px; font-weight: 600; }
+  .ff-footer-line { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--muted-foreground)); }
+  @media (max-width: 560px) { .ff-footer-line { display: none; } }
+}
