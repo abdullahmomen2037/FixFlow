@@ -1,1 +1,6 @@
 {"type":"step_started","step":"T02"}
+{"type":"feature_started","feature":"CU-02"}
+{"type":"check_verified","check":"CU-02 AC1","by":"read","how":"CustomerDetailScreen groups equipment by siteId and lists job history via listCustomerJobs sorted dueDate/createdAt newest first; sort verified by node check (B,C,A)"}
+{"type":"check_verified","check":"CU-02 AC2","by":"ran","how":"nextSiteNameError(\"  \") returns \"Give the site a name.\" in node check"}
+{"type":"check_verified","check":"CU-02 AC3","by":"read","how":"EquipmentForm posts siteId+customerId; CustomerDetailScreen lists each site equipment filtered by siteId so a Lift shows under the site it was added to"}
+{"type":"step_done","step":"T02"}

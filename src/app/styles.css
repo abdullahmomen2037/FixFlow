@@ -389,3 +389,14 @@ button { cursor: pointer; font: inherit; }
   .toolbar { align-items: stretch; }
   .toolbar-actions { justify-content: flex-end; }
 }
+
+/* Customer page: sites and equipment */
+.ff-detail-section { margin-bottom: calc(28px * var(--space-scale, 1)); }
+.ff-detail-section h2 { font-family: var(--font-heading); font-size: var(--text-h3); margin: 0; }
+.ff-site-list { display: grid; gap: 12px; }
+.ff-site-card { border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); padding: calc(14px * var(--space-scale, 1)); display: grid; gap: 12px; }
+.ff-site-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.ff-site-head h3 { font-family: var(--font-heading); font-size: var(--text-h3); margin: 0; }
+.ff-site-head p { margin: 2px 0 0; }
+.ff-site-empty { margin: 0; }
+.ff-site-card table { margin: 0; }

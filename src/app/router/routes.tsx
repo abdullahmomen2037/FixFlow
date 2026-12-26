@@ -11,6 +11,7 @@ import { appRolesFromUser } from "../../lib/roles";
 import type { AppRoleSlug } from "../../lib/roles";
 import { MarketingHome } from "../../features/home/MarketingHome";
 import { CustomersScreen } from "../../features/customers/CustomersScreen";
+import { CustomerDetailScreen } from "../../features/customers/CustomerDetailScreen";
 import { PartsScreen } from "../../features/parts/PartsScreen";
 
 type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
@@ -18,6 +19,7 @@ type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => Re
 const ROUTES: RouteDef[] = [
   { path: "/", node: () => <HomeRedirect /> },
   { path: "/customers", node: (nav) => <CustomersScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/customers/:id", node: (nav) => <CustomerDetailScreen customerId={customerIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/parts", node: () => <PartsScreen />, roles: ["dispatcher", "manager", "technician"] }
 ];
 
@@ -95,6 +97,10 @@ function GuardedPage({ path, search, navigate }: { path: string; search: string;
       {route.node(navigate)}
     </AppShell>
   );
+}
+
+function customerIdFromPath(): string {
+  return decodeURIComponent(window.location.pathname.replace(/^\/customers\//, ""));
 }
 
 function matchRoute(path: string): RouteDef | undefined {

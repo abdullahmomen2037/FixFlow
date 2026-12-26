@@ -19,8 +19,8 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Parts inventory with low stock filter, add, adjust (blocks-data-gateway-crud)
 
 ## T02 Customer page with sites, equipment and job history
-- [ ] Customer page sites and equipment (blocks-data-gateway-crud)
-- [ ] Customer page job history list (blocks-data-gateway-crud)
+- [x] Customer page sites and equipment (blocks-data-gateway-crud)
+- [x] Customer page job history list (blocks-data-gateway-crud)
 
 ## T03 Add and edit a job
 - [ ] Jobs list with filters and Add job (blocks-data-gateway-crud)
