@@ -5,7 +5,7 @@
 import type { MouseEvent } from "react";
 import "./HeaderPart.css";
 
-export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
+export function HeaderPart({ onNavigate, crumb = "" }: { onNavigate?: (path: string) => void; crumb?: string }) {
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
@@ -66,7 +66,7 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
             <span className="ds-brand-text">FixFlow</span>
           </a>
           {" "}
-          <span className="ff-header-crumb" data-sample="">Jobs</span>
+          {crumb ? <span className="ff-header-crumb">{crumb}</span> : null}
           {" "}
           <span className="ds-spacer" />
           <div className="ds-theme-switch ds-only-wide" role="group" aria-label="Colour mode">

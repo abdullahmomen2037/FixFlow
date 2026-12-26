@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useAuth } from "../providers/AuthProvider";
-import { useCurrentUser, userDisplayName } from "../../features/profile/useCurrentUser";
+import { useCurrentUser, userDisplayName, userInitials } from "../../features/profile/useCurrentUser";
 import { appRolesFromUser, roleLabel } from "../../lib/roles";
 import { collection, readList } from "../../lib/blocks/data";
 import { logout } from "../../lib/blocks/auth";
@@ -19,7 +19,7 @@ function useOpenJobCount(enabled: boolean) {
     queryFn: async () => {
       const jobs = collection("Job", ["status"]);
       const result = readList<Record<string, unknown>>(await jobs.list({ pageNo: 1, pageSize: 500 }), "getJobs");
-      return result.items.filter((job) => job.status !== "Invoiced").length;
+      return result.items.filter((job) => job.status !== "Done" && job.status !== "Invoiced").length;
     },
     queryKey: ["jobs", "open-count"],
     staleTime: 30_000
@@ -43,7 +43,7 @@ export function AppShell({ activePath, children, onNavigate }: { activePath: str
   const roles = appRolesFromUser(profile);
   const { t } = useT();
   const openJobs = useOpenJobCount(Boolean(profile));
-  const name = userDisplayName(profile) || "Signed in";
+  const name = userDisplayName(profile);
   const roleText = roles.map((slug) => roleLabel(slug)).join(", ");
   const crumbEntry = CRUMBS.find((entry) => activePath === entry.href || activePath.startsWith(`${entry.href}/`));
 
@@ -56,26 +56,19 @@ export function AppShell({ activePath, children, onNavigate }: { activePath: str
       <SidebarPart
         activePath={activePath}
         onNavigate={onNavigate}
+        roles={roles}
         name={name}
-        role={roleText}
-        initials={initialsOf(name)}
-        jobCount={openJobs.data}
+        roleLabel={roleText}
+        initials={userInitials(profile)}
+        jobCount={openJobs.isError ? undefined : openJobs.data}
         onSignOut={signOut}
       />
       <div className="ff-main">
-        <HeaderPart onNavigate={onNavigate} crumb={crumbEntry ? t(crumbEntry.labelKey) : t("app.name")} onSignOut={signOut} roles={roles} />
+        <HeaderPart onNavigate={onNavigate} crumb={crumbEntry ? t(crumbEntry.labelKey) : t("app.name")} />
         <div className="ff-content">{children}</div>
       </div>
     </div>
   );
-}
-
-function initialsOf(name: string): string {
-  const parts = name.trim().split(/\s+/).filter(Boolean);
-  if (parts.length === 0) return appInitials;
-  const first = parts[0]?.[0] ?? "";
-  const last = parts.length > 1 ? parts[parts.length - 1]?.[0] ?? "" : "";
-  return `${first}${last}`.toUpperCase() || appInitials;
 }
 
 /** Signed-out frame used by the sign-in and not-allowed screens: brand footer with the colour switch. */

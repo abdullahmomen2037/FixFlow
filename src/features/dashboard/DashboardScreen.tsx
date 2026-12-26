@@ -6,11 +6,21 @@ import { useState } from "react";
 import { SidebarPart } from "../../app/layout/SidebarPart";
 import { HeaderPart } from "../../app/layout/HeaderPart";
 import { useT } from "../../lib/i18n/LocalizationProvider";
+import type { AppRoleSlug } from "../../lib/roles";
 import { money, shortMoney, rangeLabel, type DashboardModel } from "./dashboardModel";
 import "./DashboardScreen.css";
 
-export type DashboardScreenSituation = "normal" | "not-allowed" | "empty";
+export type DashboardScreenSituation = "normal" | "not-allowed" | "empty" | "error";
 export type DashboardRangeKey = "week" | "month" | "lastMonth" | "custom";
+
+export type DashboardShell = {
+  roles?: AppRoleSlug[];
+  name: string;
+  initials: string;
+  roleLabel: string;
+  jobCount?: number;
+  onSignOut?: () => void;
+};
 
 export function DashboardScreen({
   situation = "normal",
@@ -18,6 +28,8 @@ export function DashboardScreen({
   rangeKey = "month",
   rangeText,
   showTechChart = true,
+  shell,
+  onRetry,
   onRangeChange,
   onApplyCustom,
   onNavigate
@@ -27,6 +39,8 @@ export function DashboardScreen({
   rangeKey?: DashboardRangeKey;
   rangeText?: string;
   showTechChart?: boolean;
+  shell?: DashboardShell;
+  onRetry?: () => void;
   onRangeChange?: (range: DashboardRangeKey) => void;
   onApplyCustom?: (from: string, to: string) => void;
   onNavigate?: (path: string) => void;
@@ -56,9 +70,18 @@ export function DashboardScreen({
     <div className="studio-screen-dashboard" style={{ display: "contents" }}>
       <main data-screen="dashboard">
         <div className="ds-shell tally-shell">
-          <SidebarPart onNavigate={onNavigate} />
+          <SidebarPart
+            activePath="/dashboard"
+            onNavigate={onNavigate}
+            roles={shell?.roles ?? ["manager", "dispatcher"]}
+            name={shell?.name ?? ""}
+            initials={shell?.initials ?? ""}
+            roleLabel={shell?.roleLabel ?? ""}
+            jobCount={shell?.jobCount}
+            onSignOut={shell?.onSignOut}
+          />
           <div className="ds-shell-main">
-            <HeaderPart onNavigate={onNavigate} />
+            <HeaderPart onNavigate={onNavigate} crumb={t("nav.dashboard")} />
             <div className="tally-rule" />
             <div className="tally-crumbs">{t("dash.crumbOverview")} · <b>{t("nav.dashboard")}</b></div>
             {situation === "not-allowed" ? (
@@ -94,6 +117,22 @@ export function DashboardScreen({
                     </div>
                     <p className="ds-text">{t("dash.empty")}</p>
                     <a href="/jobs" className="ds-btn ds-btn-secondary" data-goto="jobs" onClick={goTo("/jobs")}>{t("dash.openJobs")}</a>
+                  </div>
+                </div>
+              </section>
+            ) : null}
+            {situation === "error" ? (
+              <section data-state="error">
+                <div className="ds-page" style={{ paddingTop: "calc(48px * var(--space-scale, 1))" }}>
+                  <div className="ds-empty">
+                    <div className="ds-empty-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" style={{ width: "24px", height: "24px" }}>
+                        <path d="M12 9v4M12 17h.01" />
+                        <path d="M10.3 3.9 2.4 18a1.8 1.8 0 0 0 1.6 2.7h16a1.8 1.8 0 0 0 1.6-2.7L13.7 3.9a1.8 1.8 0 0 0-3.1 0Z" />
+                      </svg>
+                    </div>
+                    <p className="ds-text">{t("dash.error")}</p>
+                    <button type="button" className="ds-btn ds-btn-secondary" onClick={() => onRetry?.()}>{t("dash.retry")}</button>
                   </div>
                 </div>
               </section>

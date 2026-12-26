@@ -1,1 +1,7 @@
 {"type":"step_started","step":"T11"}
+{"type":"check_verified","check":"AC-03 AC1","by":"read","how":"SidebarPart renders name/initials/roleLabel from iam.me() and highlights activePath via ds-active; AppShell passes activePath=/customers and crumb nav.customers; Dispatch not active because only matching href gets ds-active."}
+{"type":"check_verified","check":"AC-03 AC2","by":"read","how":"SidebarPart NAV_ITEMS gate dashboard and invoices to dispatcher/manager roles only, so a technician's menu has neither."}
+{"type":"check_verified","check":"AC-03 AC3","by":"read","how":"useOpenJobCount filters status !== Done && !== Invoiced; AppShell passes jobCount undefined on error/while loading so no badge renders; 3 open jobs render as 3."}
+{"type":"check_verified","check":"DB-01 AC3","by":"read","how":"DashboardPage renders situation=not-allowed for technician-only, DashboardScreen shows dash.notAllowed 'This page is for managers.'"}
+{"type":"check_verified","check":"DB-01 AC4","by":"read","how":"DashboardPage checks jobsQuery/invoicesQuery.isError before loading and renders situation=error; DashboardScreen shows dash.error 'We couldn't load the dashboard.' with a Retry button calling refetch."}
+{"type":"step_done","step":"T11"}

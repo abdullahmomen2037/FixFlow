@@ -268,6 +268,8 @@ export const defaultDictionary = {
   "dash.allJobs": "All jobs",
   "dash.notAllowed": "This page is for managers.",
   "dash.goMyJobs": "Go to My jobs",
+  "dash.error": "We couldn't load the dashboard.",
+  "dash.retry": "Retry",
 
 
   "parts.title": "Parts",
