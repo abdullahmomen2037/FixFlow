@@ -58,7 +58,15 @@ export async function getJob(itemId: string): Promise<Job | undefined> {
   return readOne<Job>(await jobs.get(itemId), "getJobs");
 }
 
-export async function listEquipmentForCustomer(customerId: string): Promise<Equipment[]> {
+export async function setJobStatus(itemId: string, status: JobStatus): Promise<void> {
+  const payload: Record<string, unknown> = { status };
+  if (status === "Done") payload.doneDate = new Date().toISOString();
+  assertAcknowledged(await jobs.update(itemId, payload), "Saving the job");
+}
+
+export async function setJobTechnician(itemId: string, technicianId: string, technicianName: string, status: JobStatus): Promise<void> {
+  assertAcknowledged(await jobs.update(itemId, { technicianId, technicianName, status }), "Saving the job");
+}export async function listEquipmentForCustomer(customerId: string): Promise<Equipment[]> {
   return listEquipment(customerId);
 }
 

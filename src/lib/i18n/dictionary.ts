@@ -138,6 +138,12 @@ export const defaultDictionary = {
   "job.durationInvalid": "Enter minutes, 1 or more.",
   "job.peopleError": "Couldn't load people.",
 
+  "status.change": "Change status",
+  "status.moveTo": "Move to",
+  "timeline.heading": "Timeline",
+  "timeline.empty": "Nothing has happened on this job yet.",
+  "timeline.loadError": "Couldn't load the timeline.",
+
 
   "parts.title": "Parts",
   "parts.subtitle": "Stock on hand, reorder levels and prices.",

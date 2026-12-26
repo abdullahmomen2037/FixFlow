@@ -10,3 +10,11 @@
 {"type":"check_verified","check":"JB-01 AC2","by":"ran","how":"validation with empty dueDate returns \"Pick a due date.\" (node check)"}
 {"type":"check_verified","check":"JB-01 AC3","by":"read","how":"JobForm sets status Assigned when a technician is picked and stores technicianName Sam Pike; createJob writes status. node check: status=Assigned name=Sam Pike"}
 {"type":"step_done","step":"T03"}
+{"type":"step_started","step":"T04"}
+{"type":"feature_started","feature":"JB-02"}
+{"type":"schema","name":"TimelineEntry","what":"changed"}
+{"type":"check_verified","check":"JB-02 AC1","by":"ran","how":"allowedMoves(Assigned, tech) returned only [In progress] (node check); ChangeStatusMenu offers exactly those moves"}
+{"type":"check_verified","check":"JB-02 AC2","by":"read","how":"move() calls setJobStatus then writeTimeline with actorName (signed-in name) and createdAt=now; JobTimeline shows text, actorName and time"}
+{"type":"check_verified","check":"JB-02 AC3","by":"ran","how":"allowedMoves(In progress,tech) excludes Invoiced; move() sets banner refusalMessage -> \"You can\x27t move this job from In progress to Invoiced.\" (node check)"}
+{"type":"check_unverified","check":"JB-02 live signed-in move","why":"No signed-in session in the sandbox, so the gateway write and timeline read could not be exercised live"}
+{"type":"step_done","step":"T04"}

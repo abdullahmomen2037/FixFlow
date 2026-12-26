@@ -27,8 +27,8 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Job page with Edit and equipment-from-customer (blocks-data-gateway-crud)
 
 ## T04 Status moves and the job timeline
-- [ ] Change status with allowed moves per role (blocks-data-gateway-crud)
-- [ ] Timeline written on every move (blocks-data-gateway-crud)
+- [x] Change status with allowed moves per role (blocks-data-gateway-crud)
+- [x] Timeline written on every move (blocks-data-gateway-crud)
 
 ## T05 Dispatch board and week calendar
 - [ ] Dispatch board columns with drag moves (blocks-data-gateway-crud)
