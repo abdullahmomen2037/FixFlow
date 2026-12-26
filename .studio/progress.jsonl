@@ -38,3 +38,13 @@
 {"type":"check_verified","check":"MJ-02 AC2","by":"ran","how":"add 2 of stock 5 -> stock 3 via recordStockChange delta -qty (node check)"}
 {"type":"check_verified","check":"MJ-02 AC3","by":"ran","how":"add 4 of stock 2 -> refused \"Only 2 of Filter drier in stock.\"; stock unchanged (node check)"}
 {"type":"step_done","step":"T06"}
+{"type":"step_started","step":"T07"}
+{"type":"feature_started","feature":"IN-01"}
+{"type":"feature_started","feature":"IN-02"}
+{"type":"check_verified","check":"IN-01 AC1","by":"ran","how":"computeTotals(120min,45,1 part@20,20%) -> labour 90.00, parts 20.00, subtotal 110.00, tax 22.00, total 132.00 (node check, exact)"}
+{"type":"check_verified","check":"IN-01 AC2","by":"read","how":"JobDetailScreen shows Create invoice only when status Done; else shows \"Invoice after the job is Done.\"; CreateInvoiceScreen also refuses a non-Done job"}
+{"type":"check_verified","check":"IN-01 AC3","by":"ran","how":"nextInvoiceNumber([1001..1003]) -> INV-1004 (node check); save() setJobStatus Invoiced + timeline"}
+{"type":"check_verified","check":"IN-02 AC1","by":"read","how":"InvoicesScreen filters by Unpaid/Paid; sum of shown rows computed from filtered rows (sum over rows)"}
+{"type":"check_verified","check":"IN-02 AC2","by":"read","how":"togglePaid sets status Paid + paidOn + paidByName; detail shows Paid on date and name"}
+{"type":"check_verified","check":"IN-02 AC3","by":"read","how":"InvoiceDetailScreen paper shows customer, job title, every line, subtotal, tax, total; @media print hides chrome for one A4 page"}
+{"type":"step_done","step":"T07"}

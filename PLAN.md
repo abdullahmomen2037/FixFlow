@@ -39,8 +39,8 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Log hours, add parts used, add notes (blocks-data-gateway-crud)
 
 ## T07 Invoices from done jobs, printable and paid
-- [ ] Create invoice from a Done job (blocks-data-gateway-crud)
-- [ ] Invoice list, printable page and paid status (blocks-data-gateway-crud)
+- [x] Create invoice from a Done job (blocks-data-gateway-crud)
+- [x] Invoice list, printable page and paid status (blocks-data-gateway-crud)
 
 ## T08 Manager dashboard
 - [ ] Dashboard figures, charts and date range (blocks-data-gateway-crud)

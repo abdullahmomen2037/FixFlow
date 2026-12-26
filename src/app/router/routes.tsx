@@ -19,6 +19,9 @@ import { DispatchScreen } from "../../features/jobs/DispatchScreen";
 import { CalendarScreen } from "../../features/jobs/CalendarScreen";
 import { MyJobsScreen } from "../../features/jobs/MyJobsScreen";
 import { MyJobDetailScreen } from "../../features/jobs/MyJobDetailScreen";
+import { InvoicesScreen } from "../../features/invoices/InvoicesScreen";
+import { InvoiceDetailScreen } from "../../features/invoices/InvoiceDetailScreen";
+import { CreateInvoiceScreen } from "../../features/invoices/CreateInvoiceScreen";
 import { PartsScreen } from "../../features/parts/PartsScreen";
 
 type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
@@ -33,6 +36,9 @@ const ROUTES: RouteDef[] = [
   { path: "/calendar", node: (nav) => <CalendarScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/my-jobs", node: (nav) => <MyJobsScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/my-jobs/:id", node: (nav) => <MyJobDetailScreen jobId={segmentAfter("/my-jobs/")} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/invoices", node: (nav) => <InvoicesScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/invoices/:id", node: (nav) => <InvoiceDetailScreen invoiceId={segmentAfter("/invoices/")} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/jobs/:id/invoice", node: (nav) => <CreateInvoiceScreen jobId={segmentAfter("/jobs/").replace(/\/invoice$/, "")} onNavigate={nav} />, roles: ["dispatcher", "manager"] },
   { path: "/jobs/new", node: (nav) => <NewJobScreen onNavigate={nav} />, roles: ["dispatcher", "manager"] },
   { path: "/jobs/:id", node: (nav) => <JobDetailScreen jobId={jobIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
 ];
@@ -128,5 +134,8 @@ function segmentAfter(prefix: string): string {
 function matchRoute(path: string): RouteDef | undefined {
   const exact = ROUTES.find((route) => route.path === path);
   if (exact) return exact;
-  return ROUTES.find((route) => route.path !== "/" && path.startsWith(`${route.path}/`));
+  if (/^\/jobs\/[^/]+\/invoice$/.test(path)) {
+    return ROUTES.find((route) => route.path === "/jobs/:id/invoice");
+  }
+  return ROUTES.find((route) => route.path !== "/" && path.startsWith(`${route.path}/`) && !route.path.includes(":id/invoice"));
 }

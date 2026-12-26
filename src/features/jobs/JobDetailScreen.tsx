@@ -9,6 +9,7 @@ import { listTimeline, writeTimeline, isMoveAllowed, refusalMessage, movedMessag
 import { JobForm } from "./JobForm";
 import { ChangeStatusMenu } from "./ChangeStatusMenu";
 import { JobTimeline } from "./JobTimeline";
+import { invoicesForJob } from "../invoices/invoicesApi";
 import { Alert } from "../../shared/ui/Alert";
 
 type Props = { jobId: string; onNavigate: (path: string) => void };
@@ -33,6 +34,8 @@ export function JobDetailScreen({ jobId, onNavigate }: Props) {
 
   const jobQuery = useQuery({ queryFn: () => getJob(jobId), queryKey: ["jobs", jobId] });
   const timelineQuery = useQuery({ queryFn: () => listTimeline(jobId), queryKey: ["timeline", jobId] });
+  const invoiceQuery = useQuery({ queryFn: () => invoicesForJob(jobId), queryKey: ["invoices", "for-job", jobId] });
+  const invoice = invoiceQuery.data?.[0];
   const job = jobQuery.data;
   const isAssignedTechnician = Boolean(job?.technicianId) && job?.technicianId === myId;
 
@@ -98,8 +101,18 @@ export function JobDetailScreen({ jobId, onNavigate }: Props) {
               {isStaff ? (
                 <button className="ds-btn ds-btn-secondary ds-btn-sm" type="button" onClick={() => setFormOpen(true)}>{t("job.edit")}</button>
               ) : null}
+              {isStaff && job.status === "Done" && !invoice ? (
+                <button className="ds-btn ds-btn-sm" type="button" onClick={() => onNavigate(`/jobs/${jobId}/invoice`)}>{t("invoice.create")}</button>
+              ) : null}
+              {isStaff && invoice?.itemId ? (
+                <button className="ds-btn ds-btn-secondary ds-btn-sm" type="button" onClick={() => onNavigate(`/invoices/${invoice.itemId}`)}>{invoice.number || t("invoice.view")}</button>
+              ) : null}
             </div>
           </div>
+
+          {isStaff && job.status !== "Done" && job.status !== "Invoiced" ? (
+            <p className="muted ff-invoice-hint">{t("invoice.notDone")}</p>
+          ) : null}
 
           <div className="table-shell">
             <table>

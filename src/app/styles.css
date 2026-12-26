@@ -485,3 +485,35 @@ button { cursor: pointer; font: inherit; }
 .ff-qty { flex: 0 0 90px !important; }
 .ff-grow { flex: 1 1 200px !important; }
 .ff-inline-form .ds-textarea { min-height: 60px; }
+
+/* Invoices */
+.ff-search { max-width: 320px; }
+.ff-invoice-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; }
+.ff-invoice-form { display: grid; gap: 16px; }
+.ff-invoice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 200px)); gap: 12px; }
+.ff-qty-input { max-width: 80px; }
+.ff-totals { display: grid; gap: 6px; margin: 8px 0 0; max-width: 320px; margin-left: auto; }
+.ff-totals > div { display: flex; justify-content: space-between; gap: 24px; }
+.ff-totals dt { color: hsl(var(--muted-foreground)); margin: 0; }
+.ff-totals dd { margin: 0; }
+.ff-total-row { border-top: 1px solid hsl(var(--border)); padding-top: 8px; font-weight: 700; font-size: 16px; }
+.ff-total-row dt { color: hsl(var(--foreground)); }
+.ff-form-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.ff-invoice-hint { margin: -6px 0 14px; font-size: 13px; }
+.ff-invoice-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.ff-invoice-paper { background: hsl(var(--card)); border: 1px solid hsl(var(--border)); border-radius: var(--radius); padding: calc(28px * var(--space-scale, 1)); max-width: 760px; display: grid; gap: 20px; }
+.ff-invoice-head { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.ff-invoice-head h1 { font-family: var(--font-heading); margin: 0; font-size: 22px; }
+.ff-invoice-head p { margin: 2px 0 0; }
+.ff-invoice-meta { display: grid; gap: 4px; text-align: right; font-size: 13px; }
+.ff-invoice-meta > div { display: flex; gap: 10px; justify-content: flex-end; }
+.ff-invoice-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.ff-invoice-parties p { margin: 4px 0 0; font-weight: 600; }
+.ff-invoice-paid { margin: 0; font-size: 13px; }
+
+@media print {
+  .ff-no-print, .ff-side, header, footer, .ff-invoice-toolbar { display: none !important; }
+  .ff-invoice-paper { border: 0; padding: 0; }
+  body, .ff-invoice-paper { background: #fff; color: #000; }
+  .ff-totals { max-width: none; }
+}
