@@ -23,8 +23,8 @@ Durable dev record. One line per item; skill in parentheses. `no skill` = plain 
 - [x] Customer page job history list (blocks-data-gateway-crud)
 
 ## T03 Add and edit a job
-- [ ] Jobs list with filters and Add job (blocks-data-gateway-crud)
-- [ ] Job page with Edit and equipment-from-customer (blocks-data-gateway-crud)
+- [x] Jobs list with filters and Add job (blocks-data-gateway-crud)
+- [x] Job page with Edit and equipment-from-customer (blocks-data-gateway-crud)
 
 ## T04 Status moves and the job timeline
 - [ ] Change status with allowed moves per role (blocks-data-gateway-crud)

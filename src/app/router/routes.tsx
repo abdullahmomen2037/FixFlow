@@ -12,6 +12,9 @@ import type { AppRoleSlug } from "../../lib/roles";
 import { MarketingHome } from "../../features/home/MarketingHome";
 import { CustomersScreen } from "../../features/customers/CustomersScreen";
 import { CustomerDetailScreen } from "../../features/customers/CustomerDetailScreen";
+import { JobsScreen } from "../../features/jobs/JobsScreen";
+import { JobDetailScreen } from "../../features/jobs/JobDetailScreen";
+import { NewJobScreen } from "../../features/jobs/NewJobScreen";
 import { PartsScreen } from "../../features/parts/PartsScreen";
 
 type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
@@ -20,7 +23,10 @@ const ROUTES: RouteDef[] = [
   { path: "/", node: () => <HomeRedirect /> },
   { path: "/customers", node: (nav) => <CustomersScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
   { path: "/customers/:id", node: (nav) => <CustomerDetailScreen customerId={customerIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
-  { path: "/parts", node: () => <PartsScreen />, roles: ["dispatcher", "manager", "technician"] }
+  { path: "/parts", node: () => <PartsScreen />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/jobs", node: (nav) => <JobsScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/jobs/new", node: (nav) => <NewJobScreen onNavigate={nav} />, roles: ["dispatcher", "manager"] },
+  { path: "/jobs/:id", node: (nav) => <JobDetailScreen jobId={jobIdFromPath()} onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
 ];
 
 function HomeRedirect() {
@@ -97,6 +103,10 @@ function GuardedPage({ path, search, navigate }: { path: string; search: string;
       {route.node(navigate)}
     </AppShell>
   );
+}
+
+function jobIdFromPath(): string {
+  return decodeURIComponent(window.location.pathname.replace(/^\/jobs\//, ""));
 }
 
 function customerIdFromPath(): string {

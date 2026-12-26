@@ -400,3 +400,9 @@ button { cursor: pointer; font: inherit; }
 .ff-site-head p { margin: 2px 0 0; }
 .ff-site-empty { margin: 0; }
 .ff-site-card table { margin: 0; }
+
+/* Jobs: form helpers and filters */
+.ff-inline { display: flex; gap: 8px; }
+.ff-inline input { min-width: 0; }
+.ff-filter { min-width: 180px; }
+.form-hint { grid-column: 1 / -1; font-size: 12px; color: hsl(var(--muted-foreground)); margin: 0; }

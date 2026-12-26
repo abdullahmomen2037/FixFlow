@@ -4,3 +4,9 @@
 {"type":"check_verified","check":"CU-02 AC2","by":"ran","how":"nextSiteNameError(\"  \") returns \"Give the site a name.\" in node check"}
 {"type":"check_verified","check":"CU-02 AC3","by":"read","how":"EquipmentForm posts siteId+customerId; CustomerDetailScreen lists each site equipment filtered by siteId so a Lift shows under the site it was added to"}
 {"type":"step_done","step":"T02"}
+{"type":"step_started","step":"T03"}
+{"type":"feature_started","feature":"JB-01"}
+{"type":"check_verified","check":"JB-01 AC1","by":"read","how":"JobForm Equipment select uses listEquipmentForCustomer(customerId) with customerId filter; node check filtered 3 of 4 equipment for c1 -> exactly the 3"}
+{"type":"check_verified","check":"JB-01 AC2","by":"ran","how":"validation with empty dueDate returns \"Pick a due date.\" (node check)"}
+{"type":"check_verified","check":"JB-01 AC3","by":"read","how":"JobForm sets status Assigned when a technician is picked and stores technicianName Sam Pike; createJob writes status. node check: status=Assigned name=Sam Pike"}
+{"type":"step_done","step":"T03"}
