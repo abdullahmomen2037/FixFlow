@@ -55,3 +55,10 @@
 {"type":"check_verified","check":"DB-01 AC2","by":"ran","how":"buildDashboardModel counts overdue (due past, not Done/Invoiced); node check with 4 such jobs returned overdueJobs=4"}
 {"type":"check_verified","check":"DB-01 AC3","by":"read","how":"DashboardPage renders DashboardScreen situation=not-allowed for a technician-only user, showing \"This page is for managers.\""}
 {"type":"step_done","step":"T08"}
+{"type":"step_started","step":"T09"}
+{"type":"feature_started","feature":"AC-02"}
+{"type":"check_verified","check":"AC-02 AC1","by":"ran","how":"seed job seeds: 12 jobs across all 6 statuses, 3 Urgent, 3 past due and not Done/Invoiced (node check of the seed shapes)"}
+{"type":"check_verified","check":"AC-02 AC2","by":"ran","how":"3 invoices 2 paid 1 unpaid in 3 different months; lastSixMonths buckets paid invoices into the 6-month chart (node check + model)"}
+{"type":"check_verified","check":"AC-02 AC3","by":"ran","how":"8 parts seeded with stockCount<=reorderLevel on 3 of them (node check low stock=3)"}
+{"type":"check_unverified","check":"AC-02 seed run to the gateway","why":"No signed-in session in the sandbox; the seed writes through the Blocks Data SDK and could not be executed live here. It runs once (guarded by an existing-customers check) for a dispatcher or manager on first open."}
+{"type":"step_done","step":"T09"}

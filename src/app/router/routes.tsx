@@ -6,7 +6,8 @@ import { CallbackPage } from "../../features/auth/CallbackPage";
 import { LoginPage } from "../../features/auth/LoginPage";
 import { NotFoundPage } from "../../features/auth/NotFoundPage";
 import { NotAllowedPage } from "../../features/auth/NotAllowedPage";
-import { useCurrentUser } from "../../features/profile/useCurrentUser";
+import { useCurrentUser, userDisplayName } from "../../features/profile/useCurrentUser";
+import { useSampleSeed } from "../../features/jobs/useSampleSeed";
 import { appRolesFromUser } from "../../lib/roles";
 import type { AppRoleSlug } from "../../lib/roles";
 import { MarketingHome } from "../../features/home/MarketingHome";
@@ -93,12 +94,22 @@ export function AppRouter() {
 function GuardedPage({ path, search, navigate }: { path: string; search: string; navigate: (path: string) => void }) {
   const me = useCurrentUser();
   const roles = appRolesFromUser(me.data?.data);
+  const canSeed = roles.includes("dispatcher") || roles.includes("manager");
+  const { seeding } = useSampleSeed(canSeed, userDisplayName(me.data?.data) || "");
   void search;
 
   if (me.isLoading) return null;
   // Signed in but with none of this app's roles.
   if (roles.length === 0) {
     return <NotAllowedPage />;
+  }
+
+  if (seeding) {
+    return (
+      <AppShell activePath={path} onNavigate={navigate}>
+        <p className="muted" style={{ padding: "24px" }}>Loading...</p>
+      </AppShell>
+    );
   }
 
   const route = matchRoute(path);
