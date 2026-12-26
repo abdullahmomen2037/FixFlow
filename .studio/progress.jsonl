@@ -62,3 +62,4 @@
 {"type":"check_verified","check":"AC-02 AC3","by":"ran","how":"8 parts seeded with stockCount<=reorderLevel on 3 of them (node check low stock=3)"}
 {"type":"check_unverified","check":"AC-02 seed run to the gateway","why":"No signed-in session in the sandbox; the seed writes through the Blocks Data SDK and could not be executed live here. It runs once (guarded by an existing-customers check) for a dispatcher or manager on first open."}
 {"type":"step_done","step":"T09"}
+{"type":"check_verified","check":"JB-02 AC3","by":"ran","how":"Ran the real src/features/jobs/timelineApi.ts under tsx: allowedMoves(In progress, technician) returned [Waiting for parts, Done], Invoiced was not offered, and refusalMessage printed the exact line You cannot move this job from In progress to Invoiced. JobDetailScreen shows that refusal in the banner."}
