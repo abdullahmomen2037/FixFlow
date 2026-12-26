@@ -1,0 +1,13 @@
+{
+  "schemaName": "Equipment",
+  "collectionName": "Equipment",
+  "schemaType": 1,
+  "fields": [
+    { "name": "name", "type": "String", "isArray": false },
+    { "name": "equipType", "type": "String", "isArray": false },
+    { "name": "makeModel", "type": "String", "isArray": false },
+    { "name": "serialNumber", "type": "String", "isArray": false },
+    { "name": "siteId", "type": "String", "isArray": false },
+    { "name": "customerId", "type": "String", "isArray": false }
+  ]
+}

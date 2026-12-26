@@ -1,0 +1,56 @@
+{
+  "records": {
+    "Staff": [
+      {
+        "itemId": "staff-1",
+        "name": "Sam Pike"
+      },
+      {
+        "itemId": "staff-2",
+        "name": "Ada Nunes"
+      },
+      {
+        "itemId": "staff-3",
+        "name": "Ray Okoro"
+      }
+    ],
+    "Job": [
+      {
+        "itemId": "job-1",
+        "title": "Lift 2 door sensor fault",
+        "customer": "Civic Lifts",
+        "technician": "Ada Nunes",
+        "dueDate": "20 Oct 2025"
+      },
+      {
+        "itemId": "job-2",
+        "title": "Generator won\u0027t hold load",
+        "customer": "Marlow Cold Store",
+        "technician": "Ray Okoro",
+        "dueDate": "21 Oct 2025"
+      },
+      {
+        "itemId": "job-3",
+        "title": "Split unit icing over",
+        "customer": "Northgate Estates",
+        "technician": "Sam Pike",
+        "dueDate": "22 Oct 2025"
+      },
+      {
+        "itemId": "job-4",
+        "title": "Quarterly AC service, rooftop units",
+        "customer": "Pier 9 Hotel",
+        "dueDate": "23 Oct 2025"
+      }
+    ]
+  },
+  "me": {},
+  "empty": {
+    "dashboard": {
+      "empty": [
+        "Job",
+        "Staff"
+      ]
+    }
+  }
+}

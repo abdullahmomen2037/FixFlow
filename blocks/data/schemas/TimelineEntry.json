@@ -1,0 +1,11 @@
+{
+  "schemaName": "TimelineEntry",
+  "collectionName": "TimelineEntries",
+  "schemaType": 1,
+  "fields": [
+    { "name": "jobId", "type": "String", "isArray": false },
+    { "name": "kind", "type": "String", "isArray": false },
+    { "name": "text", "type": "String", "isArray": false },
+    { "name": "actorName", "type": "String", "isArray": false }
+  ]
+}

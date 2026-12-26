@@ -1,0 +1,13 @@
+{
+  "schemaName": "PartUsed",
+  "collectionName": "PartsUsed",
+  "schemaType": 1,
+  "fields": [
+    { "name": "jobId", "type": "String", "isArray": false },
+    { "name": "partId", "type": "String", "isArray": false },
+    { "name": "partName", "type": "String", "isArray": false },
+    { "name": "quantity", "type": "Int", "isArray": false },
+    { "name": "unitPrice", "type": "Float", "isArray": false },
+    { "name": "addedByName", "type": "String", "isArray": false }
+  ]
+}

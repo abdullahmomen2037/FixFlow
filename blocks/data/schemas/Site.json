@@ -1,0 +1,10 @@
+{
+  "schemaName": "Site",
+  "collectionName": "Sites",
+  "schemaType": 1,
+  "fields": [
+    { "name": "siteName", "type": "String", "isArray": false },
+    { "name": "address", "type": "String", "isArray": false },
+    { "name": "customerId", "type": "String", "isArray": false }
+  ]
+}

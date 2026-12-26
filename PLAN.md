@@ -1,0 +1,52 @@
+# FixFlow build plan
+
+Durable dev record. One line per item; skill in parentheses. `no skill` = plain UI. Steps follow `.studio/plan.md`.
+
+## Branding & shell
+- [x] App shell, tokens, design kit, brand (this app's shell port)
+- [x] Colour mode Light/Dark/Auto with no flash (this app's shell)
+- [x] Sign in, role guard, not-allowed page (blocks-iam-access-control)
+- [x] Localization module app-27674db5, English (blocks-localization-configuration)
+
+## Data and access
+- [x] Customer, Site, Equipment, Part, StockChange schemas + rules (blocks-data-gateway-configuration)
+- [x] Job, ChecklistItem, TimelineEntry schemas + rules (blocks-data-gateway-configuration)
+- [x] HoursEntry, PartUsed, Note, Invoice, InvoiceLine schemas + rules (blocks-data-gateway-configuration)
+- [x] Roles Dispatcher, Technician, Manager (blocks-iam-access-control)
+
+## T01 Sign in, roles and the customers list
+- [x] Customers list with search, add, edit (blocks-data-gateway-crud)
+- [x] Parts inventory with low stock filter, add, adjust (blocks-data-gateway-crud)
+
+## T02 Customer page with sites, equipment and job history
+- [ ] Customer page sites and equipment (blocks-data-gateway-crud)
+- [ ] Customer page job history list (blocks-data-gateway-crud)
+
+## T03 Add and edit a job
+- [ ] Jobs list with filters and Add job (blocks-data-gateway-crud)
+- [ ] Job page with Edit and equipment-from-customer (blocks-data-gateway-crud)
+
+## T04 Status moves and the job timeline
+- [ ] Change status with allowed moves per role (blocks-data-gateway-crud)
+- [ ] Timeline written on every move (blocks-data-gateway-crud)
+
+## T05 Dispatch board and week calendar
+- [ ] Dispatch board columns with drag moves (blocks-data-gateway-crud)
+- [ ] Week calendar per technician with overlap warning (blocks-data-gateway-crud)
+
+## T06 My jobs phone page with hours, parts and notes
+- [ ] My jobs list and job details with checklist (blocks-data-gateway-crud)
+- [ ] Log hours, add parts used, add notes (blocks-data-gateway-crud)
+
+## T07 Invoices from done jobs, printable and paid
+- [ ] Create invoice from a Done job (blocks-data-gateway-crud)
+- [ ] Invoice list, printable page and paid status (blocks-data-gateway-crud)
+
+## T08 Manager dashboard
+- [ ] Dashboard figures, charts and date range (blocks-data-gateway-crud)
+
+## T09 Sample data so every screen is alive
+- [ ] Seed customers, parts, jobs, invoices once (blocks-data-gateway-crud)
+
+## Final
+- [x] Check and build app

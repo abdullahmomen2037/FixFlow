@@ -1,0 +1,306 @@
+<style>
+  /* Tally: black ink, mono figures, table first */
+  .tally-shell { display: grid; grid-template-columns: 216px 1fr; min-height: 100vh; background: hsl(var(--background)); }
+  .tally-side { display: flex; flex-direction: column; gap: 0; border-right: 1px solid hsl(var(--border)); background: hsl(var(--card)); }
+  .tally-brand { display: flex; align-items: center; gap: 8px; padding: calc(16px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--border)); font-family: var(--font-heading); font-weight: 700; letter-spacing: -0.02em; font-size: 15px; }
+  .tally-mark { width: 22px; height: 22px; border-radius: 4px; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); display: grid; place-items: center; font-size: 11px; font-weight: 700; font-family: var(--font-heading); flex: none; }
+  .tally-side .ds-nav { flex-direction: column; align-items: stretch; padding: calc(12px * var(--space-scale, 1)) 0; gap: 2px; }
+  .tally-side .ds-nav-item { padding: calc(8px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); border-radius: 0; border-left: 2px solid transparent; font-size: 13px; }
+  .tally-side .ds-nav-item.ds-active { background: hsl(var(--muted)); border-left-color: hsl(var(--primary)); font-weight: 600; }
+  .tally-side .ds-nav-item svg { width: 16px; height: 16px; opacity: 0.75; }
+  .tally-me { margin-top: auto; display: flex; flex-direction: column; gap: calc(8px * var(--space-scale, 1)); padding: calc(12px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); border-top: 1px solid hsl(var(--border)); }
+  .tally-me .ds-user-name { font-size: 13px; }
+  .tally-me .ds-user-role { font-size: 11px; font-family: var(--font-sans); }
+  .tally-me .ds-btn { justify-content: flex-start; }
+
+  .tally-top { display: flex; align-items: center; gap: calc(12px * var(--space-scale, 1)); height: 52px; padding: 0 calc(24px * var(--space-scale, 1)); border-bottom: 3px solid hsl(var(--foreground)); background: hsl(var(--card)); }
+  .tally-top .ds-theme-switch { margin-left: auto; }
+  .tally-crumbs { font-family: var(--font-sans); font-size: 12px; color: hsl(var(--muted-foreground)); }
+  .tally-crumbs b { color: hsl(var(--foreground)); font-weight: 600; }
+
+  /* the one ruled figure row */
+  .tally-figs { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); margin-top: calc(24px * var(--space-scale, 1)); }
+  .tally-fig { padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); border-left: 1px solid hsl(var(--border)); display: flex; flex-direction: column; gap: calc(4px * var(--space-scale, 1)); }
+  .tally-fig:first-child { border-left: 0; }
+  .tally-fig-label { font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: hsl(var(--muted-foreground)); }
+  .tally-fig-value { font-family: var(--font-heading); font-size: 32px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .tally-fig-unit { font-size: 14px; font-weight: 500; color: hsl(var(--muted-foreground)); margin-left: 2px; letter-spacing: 0; }
+  .tally-fig-note { font-family: var(--font-sans); font-size: 12px; color: hsl(var(--muted-foreground)); }
+  .tally-fig-note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+  /* charts */
+  .tally-charts { display: grid; grid-template-columns: 1.35fr 1fr; gap: calc(24px * var(--space-scale, 1)); margin-top: calc(24px * var(--space-scale, 1)); }
+  .tally-panel { border: 1px solid hsl(var(--border)); border-radius: var(--radius); background: hsl(var(--card)); padding: calc(16px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); }
+  .tally-panel-head { display: flex; align-items: baseline; gap: calc(8px * var(--space-scale, 1)); }
+  .tally-panel-head h2 { font-family: var(--font-heading); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+  .tally-panel-head .tally-sub { font-family: var(--font-sans); font-size: 11px; color: hsl(var(--muted-foreground)); }
+  .tally-panel-head .ds-spacer { flex: 1; }
+  .tally-panel-head a { font-family: var(--font-sans); font-size: 12px; }
+
+  .tally-bars { display: grid; grid-template-columns: repeat(6, 1fr); align-items: end; gap: calc(12px * var(--space-scale, 1)); height: 150px; margin-top: calc(20px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--foreground)); }
+  .tally-bar { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .tally-bar i { display: block; width: 100%; max-width: 44px; background: hsl(var(--primary)); border-radius: 2px 2px 0 0; }
+  .tally-bar.last i { background: hsl(var(--muted-foreground)); }
+  .tally-bar .tally-bar-val { position: absolute; top: -18px; font-family: var(--font-sans); font-size: 11px; font-variant-numeric: tabular-nums; color: hsl(var(--muted-foreground)); white-space: nowrap; }
+  .tally-axis { display: grid; grid-template-columns: repeat(6, 1fr); gap: calc(12px * var(--space-scale, 1)); margin-top: calc(6px * var(--space-scale, 1)); }
+  .tally-axis span { text-align: center; font-family: var(--font-sans); font-size: 11px; color: hsl(var(--muted-foreground)); }
+
+  .tally-techs { display: flex; flex-direction: column; gap: calc(12px * var(--space-scale, 1)); margin-top: calc(20px * var(--space-scale, 1)); }
+  .tally-tech { display: grid; grid-template-columns: 96px 1fr 36px; align-items: center; gap: calc(12px * var(--space-scale, 1)); }
+  .tally-tech-name { font-family: var(--font-sans); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tally-tech-track { height: 10px; background: hsl(var(--muted)); border-radius: 2px; overflow: hidden; }
+  .tally-tech-track i { display: block; height: 100%; background: hsl(var(--primary)); border-radius: 2px; }
+  .tally-tech-num { font-family: var(--font-sans); font-size: 13px; font-variant-numeric: tabular-nums; text-align: right; }
+
+  .tally-table-card { margin-top: calc(24px * var(--space-scale, 1)); }
+  .tally-table-card .ds-num { font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+  .tally-mono { font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 1080px) {
+    .tally-charts { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 900px) {
+    .tally-shell { grid-template-columns: 1fr; }
+    .tally-side { display: none; }
+    .tally-figs { grid-template-columns: repeat(2, 1fr); }
+    .tally-fig:nth-child(3) { border-left: 0; }
+    .tally-fig:nth-child(n+3) { border-top: 1px solid hsl(var(--border)); }
+    .tally-top { padding: 0 calc(16px * var(--space-scale, 1)); }
+  }
+  @media (max-width: 560px) {
+    .tally-figs { grid-template-columns: 1fr; }
+    .tally-fig { border-left: 0; }
+    .tally-fig + .tally-fig { border-top: 1px solid hsl(var(--border)); }
+    .tally-fig-value { font-size: 28px; }
+  }
+</style><main data-screen="dashboard" data-eid="e1">
+  <div class="ds-shell tally-shell" data-eid="e2">
+    <div data-part="sidebar" data-eid="e3"></div>
+    <div class="ds-shell-main" data-eid="e4">
+      <div data-part="header" data-eid="e5"></div>
+
+      <div class="tally-top" data-eid="e6">
+        <span class="tally-crumbs" data-eid="e7">Overview · <b>Dashboard</b></span>
+        <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e8">
+          <button class="ds-active" aria-label="Light" data-eid="e9">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.5 1.5M18 18l1.5 1.5M4.5 19.5 6 18M18 6l1.5-1.5"/></svg>
+          </button>
+          <button aria-label="Dark" data-eid="e10">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          </button>
+          <button aria-label="Auto" data-eid="e11">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div data-eid="content">
+        <div class="ds-page" style="padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: calc(48px * var(--space-scale, 1))" data-eid="e12">
+          <div class="ds-page-head" data-eid="e13">
+            <div data-eid="e14">
+              <h1 class="ds-h1" data-eid="e15">Dashboard</h1>
+              <p class="ds-text ds-muted" style="margin-top: calc(4px * var(--space-scale, 1))" data-eid="e16">The last 30 days, worked out from jobs and invoices.</p>
+            </div>
+            <div class="ds-actions" data-eid="e17">
+              <a class="ds-btn ds-btn-secondary" data-goto="dispatch" data-eid="e18">Dispatch</a>
+              <a class="ds-btn ds-btn-secondary" data-goto="calendar" data-eid="e19">Calendar</a>
+            </div>
+          </div>
+
+          <!-- Date range filter, one row -->
+          <form class="ds-filter-bar" style="margin-top: calc(16px * var(--space-scale, 1))" data-eid="e20">
+            <div class="ds-tabs" role="tablist" aria-label="Date range" data-eid="e21">
+              <button class="ds-tab" role="tab" aria-selected="false" data-eid="e22">This week</button>
+              <button class="ds-tab ds-active" role="tab" aria-selected="true" data-eid="e23">This month</button>
+              <button class="ds-tab" role="tab" aria-selected="false" data-eid="e24">Last month</button>
+              <button class="ds-tab" role="tab" aria-selected="false" data-eid="e25">Custom</button>
+            </div>
+            <span class="ds-spacer" data-eid="e26"></span>
+            <span class="ds-muted" style="font-family: var(--font-sans); font-size: 12px" data-eid="e27">1 Oct 2025 – 31 Oct 2025</span>
+            <button class="ds-btn ds-btn-sm" type="submit" data-eid="e28">Apply</button>
+          </form>
+
+          <!-- Figures row: plain numbers split by rules -->
+          <div class="tally-figs" data-eid="e29">
+            <div class="tally-fig" data-eid="e30">
+              <span class="tally-fig-label" data-eid="e31">Open jobs</span>
+              <span class="tally-fig-value" data-sample="Open jobs" data-eid="e32">27</span>
+              <span class="tally-fig-note" data-eid="e33">Not yet Done or Invoiced</span>
+            </div>
+            <div class="tally-fig" data-eid="e34">
+              <span class="tally-fig-label" data-eid="e35">Overdue jobs</span>
+              <span class="tally-fig-value" data-sample="Overdue jobs" data-eid="e36">4<span class="tally-fig-unit" data-eid="e37">jobs</span></span>
+              <span class="tally-fig-note" data-eid="e38"><a data-goto="jobs" data-eid="e39">Past due and still open</a></span>
+            </div>
+            <div class="tally-fig" data-eid="e40">
+              <span class="tally-fig-label" data-eid="e41">Average time to finish</span>
+              <span class="tally-fig-value" data-sample="Average time to finish" data-eid="e42">2.4<span class="tally-fig-unit" data-eid="e43">days</span></span>
+              <span class="tally-fig-note" data-eid="e44">From job created to Done</span>
+            </div>
+            <div class="tally-fig" data-eid="e45">
+              <span class="tally-fig-label" data-eid="e46">Revenue</span>
+              <span class="tally-fig-value" data-sample="Revenue" data-eid="e47">€4,860.00</span>
+              <span class="tally-fig-note" data-eid="e48">Paid invoices, this month</span>
+            </div>
+          </div>
+
+          <!-- Charts -->
+          <div class="tally-charts" data-eid="e49">
+            <section class="tally-panel" data-eid="e50">
+              <div class="tally-panel-head" data-eid="e51">
+                <h2 data-eid="e52">Revenue by month</h2>
+                <span class="tally-sub" data-eid="e53">Paid invoices · last 6 months</span>
+                <span class="ds-spacer" data-eid="e54"></span>
+                <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="invoices" data-eid="e55">All invoices</a>
+              </div>
+              <div class="tally-bars" aria-hidden="true" data-eid="e56">
+                <div class="tally-bar" style="height: 100%" data-eid="e57">
+                  <span class="tally-bar-val" data-sample data-eid="e58">€2,640</span>
+                  <i style="height: 54%"></i>
+                </div>
+                <div class="tally-bar" style="height: 100%" data-eid="e59">
+                  <span class="tally-bar-val" data-sample data-eid="e60">€3,120</span>
+                  <i style="height: 64%"></i>
+                </div>
+                <div class="tally-bar" style="height: 100%" data-eid="e61">
+                  <span class="tally-bar-val" data-sample data-eid="e62">€1,980</span>
+                  <i style="height: 41%"></i>
+                </div>
+                <div class="tally-bar" style="height: 100%" data-eid="e63">
+                  <span class="tally-bar-val" data-sample data-eid="e64">€4,200</span>
+                  <i style="height: 86%"></i>
+                </div>
+                <div class="tally-bar" style="height: 100%" data-eid="e65">
+                  <span class="tally-bar-val" data-sample data-eid="e66">€3,480</span>
+                  <i style="height: 71%"></i>
+                </div>
+                <div class="tally-bar last" style="height: 100%" data-eid="e67">
+                  <span class="tally-bar-val" data-sample data-eid="e68">€4,860</span>
+                  <i style="height: 100%"></i>
+                </div>
+              </div>
+              <div class="tally-axis" data-eid="e69">
+                <span data-eid="e70">May</span><span data-eid="e71">Jun</span><span data-eid="e72">Jul</span><span data-eid="e73">Aug</span><span data-eid="e74">Sep</span><span data-eid="e75">Oct</span>
+              </div>
+            </section>
+
+            <section class="tally-panel" data-eid="e76">
+              <div class="tally-panel-head" data-eid="e77">
+                <h2 data-eid="e78">Jobs per technician</h2>
+                <span class="tally-sub" data-eid="e79">In range</span>
+              </div>
+              <div class="tally-techs" data-eid="e80">
+                <div class="tally-tech" data-eid="e81">
+                  <span class="tally-tech-name" data-sample="Staff#1.name" data-eid="e82">Sam Pike</span>
+                  <div class="tally-tech-track" data-eid="e83"><i style="width: 100%"></i></div>
+                  <span class="tally-tech-num" data-sample data-eid="e84">9</span>
+                </div>
+                <div class="tally-tech" data-eid="e85">
+                  <span class="tally-tech-name" data-sample="Staff#2.name" data-eid="e86">Ada Nunes</span>
+                  <div class="tally-tech-track" data-eid="e87"><i style="width: 78%"></i></div>
+                  <span class="tally-tech-num" data-sample data-eid="e88">7</span>
+                </div>
+                <div class="tally-tech" data-eid="e89">
+                  <span class="tally-tech-name" data-sample="Staff#3.name" data-eid="e90">Ray Okoro</span>
+                  <div class="tally-tech-track" data-eid="e91"><i style="width: 55%"></i></div>
+                  <span class="tally-tech-num" data-sample data-eid="e92">5</span>
+                </div>
+                <div class="tally-tech" data-eid="e93">
+                  <span class="tally-tech-name ds-muted" data-eid="e94">Unassigned</span>
+                  <div class="tally-tech-track" data-eid="e95"><i style="width: 22%"></i></div>
+                  <span class="tally-tech-num" data-sample data-eid="e96">2</span>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Jobs past due, table first -->
+          <div class="ds-table-card tally-table-card" data-eid="e97">
+            <div class="ds-table-card-head" data-eid="e98">
+              <h2 class="ds-h3" data-eid="e99">Overdue jobs</h2>
+              <div class="ds-actions" data-eid="e100">
+                <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="jobs" data-eid="e101">All jobs</a>
+              </div>
+            </div>
+            <div class="ds-table-wrap" data-eid="e102">
+              <table class="ds-table ds-table-compact" data-eid="e103">
+                <thead data-eid="e104">
+                  <tr data-eid="e105">
+                    <th data-eid="e106">Job</th>
+                    <th data-eid="e107">Customer</th>
+                    <th data-eid="e108">Technician</th>
+                    <th data-eid="e109">Due date</th>
+                    <th style="text-align: right" data-eid="e110">Status</th>
+                  </tr>
+                </thead>
+                <tbody data-eid="e111">
+                  <tr data-eid="e112">
+                    <td data-sample="Job#4.title" data-eid="e113">Lift 2 door sensor fault</td>
+                    <td data-sample="Job#4.customer" data-eid="e114">Civic Lifts</td>
+                    <td data-sample="Job#4.technician" data-eid="e115">Ada Nunes</td>
+                    <td class="tally-mono" style="white-space: nowrap" data-sample="Job#4.dueDate" data-eid="e116">20 Oct 2025</td>
+                    <td style="text-align: right" data-eid="e117"><span class="ds-badge ds-badge-danger" data-eid="e118">In progress</span></td>
+                  </tr>
+                  <tr data-eid="e119">
+                    <td data-sample="Job#6.title" data-eid="e120">Generator won't hold load</td>
+                    <td data-sample="Job#6.customer" data-eid="e121">Marlow Cold Store</td>
+                    <td data-sample="Job#6.technician" data-eid="e122">Ray Okoro</td>
+                    <td class="tally-mono" style="white-space: nowrap" data-sample="Job#6.dueDate" data-eid="e123">21 Oct 2025</td>
+                    <td style="text-align: right" data-eid="e124"><span class="ds-badge ds-badge-warning" data-eid="e125">Waiting for parts</span></td>
+                  </tr>
+                  <tr data-eid="e126">
+                    <td data-sample="Job#8.title" data-eid="e127">Split unit icing over</td>
+                    <td data-sample="Job#8.customer" data-eid="e128">Northgate Estates</td>
+                    <td data-sample="Job#8.technician" data-eid="e129">Sam Pike</td>
+                    <td class="tally-mono" style="white-space: nowrap" data-sample="Job#8.dueDate" data-eid="e130">22 Oct 2025</td>
+                    <td style="text-align: right" data-eid="e131"><span class="ds-badge ds-badge-info" data-eid="e132">Assigned</span></td>
+                  </tr>
+                  <tr data-eid="e133">
+                    <td data-sample="Job#9.title" data-eid="e134">Quarterly AC service, rooftop units</td>
+                    <td data-sample="Job#9.customer" data-eid="e135">Pier 9 Hotel</td>
+                    <td class="ds-muted" data-eid="e136">Unassigned</td>
+                    <td class="tally-mono" style="white-space: nowrap" data-sample="Job#9.dueDate" data-eid="e137">23 Oct 2025</td>
+                    <td style="text-align: right" data-eid="e138"><span class="ds-badge ds-badge-quiet" data-eid="e139">New</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Not allowed: technician opens the dashboard -->
+  <section data-state="not-allowed" data-replaces="content" hidden data-eid="e140">
+    <div class="ds-page" style="padding-top: calc(48px * var(--space-scale, 1))" data-eid="e141">
+      <div class="ds-empty" data-eid="e142">
+        <div class="ds-empty-icon" data-eid="e143">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" style="width: 24px; height: 24px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        </div>
+        <p class="ds-text" data-eid="e144">This page is for managers.</p>
+        <a class="ds-btn ds-btn-secondary" data-goto="my-jobs" data-eid="e145">Go to My jobs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Empty: nothing in range -->
+  <section data-state="empty" data-replaces="content" hidden data-eid="e146">
+    <div class="ds-page" style="padding-top: calc(24px * var(--space-scale, 1))" data-eid="e147">
+      <div class="ds-page-head" data-eid="e148">
+        <div data-eid="e149">
+          <h1 class="ds-h1" data-eid="e150">Dashboard</h1>
+          <p class="ds-text ds-muted" style="margin-top: calc(4px * var(--space-scale, 1))" data-eid="e151">The last 30 days, worked out from jobs and invoices.</p>
+        </div>
+      </div>
+      <div class="ds-empty" data-eid="e152">
+        <div class="ds-empty-icon" data-eid="e153">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" style="width: 24px; height: 24px"><path d="M4 19h16M7 19V9M12 19V5M17 19v-7"/></svg>
+        </div>
+        <p class="ds-text" data-eid="e154">Nothing in this date range yet.</p>
+        <a class="ds-btn ds-btn-secondary" data-goto="jobs" data-eid="e155">Open jobs</a>
+      </div>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "cliVersion": "0.13.1",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-26T22:21:53.315Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "Pa31dc0b992a14d62b96582d8660313cd",
+    "service": "storage"
+  },
+  "data": [
+    {
+      "name": "Default",
+      "storageStrategy": "Azure",
+      "cloudStorageRegionEndPoint": null,
+      "host": null,
+      "port": null,
+      "userName": null,
+      "remoteBasePath": null,
+      "uploadUrlExpirySeconds": null,
+      "downloadUrlExpirySeconds": null,
+      "maxFileSizeInBytes": null,
+      "uploadCompletionRequiredFor": null,
+      "connectionStringStatus": "none",
+      "secretKeyStatus": "none",
+      "accessKeyStatus": "none",
+      "passwordStatus": "none",
+      "sftpSecretKeyStatus": "none",
+      "isPlatformManaged": true,
+      "itemId": "8a7611d4-8234-46cf-926d-4d53e6414381",
+      "createdDate": "2026-12-26T22:18:35.627Z",
+      "lastUpdatedDate": "2026-12-26T22:18:35.627Z",
+      "createdBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+      "language": null,
+      "lastUpdatedBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+      "organizationId": "",
+      "tags": []
+    }
+  ]
+}

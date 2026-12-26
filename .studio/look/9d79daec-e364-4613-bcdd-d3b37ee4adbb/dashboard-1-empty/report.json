@@ -1,0 +1,1931 @@
+{
+  "version": 1,
+  "target": ".studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+  "kind": "file",
+  "situation": "empty",
+  "startedAt": "2026-12-26T22:21:33.637Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 844,
+        "title": "Dashboard",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 120
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 16,
+            "y": 113,
+            "width": 358,
+            "height": 76
+          },
+          "content": {
+            "left": 16,
+            "right": 313
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Open jobs",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "jobs",
+          "text": "Open jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Nothing in this date range yet.",
+        "Open jobs"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - img\n  - paragraph: Nothing in this date range yet.\n  - text: Open jobs",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 844,
+        "title": "Dashboard",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 120
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 16,
+            "y": 113,
+            "width": 358,
+            "height": 76
+          },
+          "content": {
+            "left": 16,
+            "right": 313
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Open jobs",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "jobs",
+          "text": "Open jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Nothing in this date range yet.",
+        "Open jobs"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - img\n  - paragraph: Nothing in this date range yet.\n  - text: Open jobs",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Dashboard",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 128
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 24,
+            "y": 113,
+            "width": 786,
+            "height": 54
+          },
+          "content": {
+            "left": 24,
+            "right": 386
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Open jobs",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "jobs",
+          "text": "Open jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Nothing in this date range yet.",
+        "Open jobs"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - img\n  - paragraph: Nothing in this date range yet.\n  - text: Open jobs",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Dashboard",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1112
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 128
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 24,
+            "y": 113,
+            "width": 786,
+            "height": 54
+          },
+          "content": {
+            "left": 24,
+            "right": 386
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Open jobs",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "jobs",
+          "text": "Open jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Nothing in this date range yet.",
+        "Open jobs"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - img\n  - paragraph: Nothing in this date range yet.\n  - text: Open jobs",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 800,
+        "title": "Dashboard",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "span",
+            "role": "generic",
+            "name": "12",
+            "text": "12",
+            "classes": "ff-side-count",
+            "eid": "e11",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "sidebar",
+            "box": {
+              "x": 213,
+              "y": 172,
+              "width": 13,
+              "height": 17
+            }
+          },
+          "by": {
+            "tag": "section",
+            "role": "generic",
+            "name": "",
+            "text": "Dashboard The last 30 days, worked out from jobs and invoices. Nothing in this …",
+            "classes": "",
+            "eid": "e146",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 216,
+              "y": 90,
+              "width": 1064,
+              "height": 361
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "FF FixFlow Dashboard Dispatch Calendar Jobs12 Customers Parts Invoices My jobs …",
+          "classes": "ff-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "content": {
+            "left": 240,
+            "right": 1253
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "content": {
+            "left": 16,
+            "right": 226
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 240,
+            "y": 109,
+            "width": 1016,
+            "height": 54
+          },
+          "content": {
+            "left": 240,
+            "right": 602
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Open jobs",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FF FixFlow"
+        },
+        {
+          "target": "dashboard",
+          "text": "Dashboard"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Jobs12"
+        },
+        {
+          "target": "customers",
+          "text": "Customers"
+        },
+        {
+          "target": "parts",
+          "text": "Parts"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "my-jobs",
+          "text": "My jobs"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        },
+        {
+          "target": "jobs",
+          "text": "Open jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Main menu",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        }
+      ],
+      "texts": [
+        "FF",
+        "FixFlow",
+        "Dashboard",
+        "Dispatch",
+        "Calendar",
+        "Jobs",
+        "12",
+        "Customers",
+        "Parts",
+        "Invoices",
+        "My jobs",
+        "MH",
+        "Mira Hald",
+        "Manager",
+        "Sign out",
+        "Jobs",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Nothing in this date range yet.",
+        "Open jobs"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: FixFlow\n    - navigation \"Main menu\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Dispatch\n      - img\n      - text: Calendar\n      - img\n      - text: Jobs 12\n      - img\n      - text: Customers\n      - img\n      - text: Parts\n      - img\n      - text: Invoices\n      - img\n      - text: My jobs\n    - text: MH Mira Hald Manager\n    - img\n    - text: Sign out\n  - text: Jobs\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - text: Overview · Dashboard\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - img\n  - paragraph: Nothing in this date range yet.\n  - text: Open jobs",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-1.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 800,
+        "title": "Dashboard",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "span",
+            "role": "generic",
+            "name": "12",
+            "text": "12",
+            "classes": "ff-side-count",
+            "eid": "e11",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "sidebar",
+            "box": {
+              "x": 213,
+              "y": 172,
+              "width": 13,
+              "height": 17
+            }
+          },
+          "by": {
+            "tag": "section",
+            "role": "generic",
+            "name": "",
+            "text": "Dashboard The last 30 days, worked out from jobs and invoices. Nothing in this …",
+            "classes": "",
+            "eid": "e146",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 216,
+              "y": 90,
+              "width": 1064,
+              "height": 361
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": null,
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "FF FixFlow Dashboard Dispatch Calendar Jobs12 Customers Parts Invoices My jobs …",
+          "classes": "ff-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 800
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "content": {
+            "left": 240,
+            "right": 1253
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 800
+          },
+          "content": {
+            "left": 16,
+            "right": 226
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 240,
+            "y": 109,
+            "width": 1016,
+            "height": 54
+          },
+          "content": {
+            "left": 240,
+            "right": 602
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Open jobs",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FF FixFlow"
+        },
+        {
+          "target": "dashboard",
+          "text": "Dashboard"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Jobs12"
+        },
+        {
+          "target": "customers",
+          "text": "Customers"
+        },
+        {
+          "target": "parts",
+          "text": "Parts"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "my-jobs",
+          "text": "My jobs"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        },
+        {
+          "target": "jobs",
+          "text": "Open jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Main menu",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        }
+      ],
+      "texts": [
+        "FF",
+        "FixFlow",
+        "Dashboard",
+        "Dispatch",
+        "Calendar",
+        "Jobs",
+        "12",
+        "Customers",
+        "Parts",
+        "Invoices",
+        "My jobs",
+        "MH",
+        "Mira Hald",
+        "Manager",
+        "Sign out",
+        "Jobs",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Nothing in this date range yet.",
+        "Open jobs"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: FixFlow\n    - navigation \"Main menu\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Dispatch\n      - img\n      - text: Calendar\n      - img\n      - text: Jobs 12\n      - img\n      - text: Customers\n      - img\n      - text: Parts\n      - img\n      - text: Invoices\n      - img\n      - text: My jobs\n    - text: MH Mira Hald Manager\n    - img\n    - text: Sign out\n  - text: Jobs\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - text: Overview · Dashboard\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - img\n  - paragraph: Nothing in this date range yet.\n  - text: Open jobs",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-26T22:21:43.853Z"
+}

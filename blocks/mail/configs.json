@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "cliVersion": "0.13.1",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-26T22:21:53.315Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "Pa31dc0b992a14d62b96582d8660313cd",
+    "service": "mail"
+  },
+  "data": [
+    {
+      "name": "Default",
+      "host": null,
+      "port": 0,
+      "enableSSL": false,
+      "senderName": "SELISE Blocks",
+      "senderAddress": "apps@selise.co",
+      "senderUserName": null,
+      "accountPassword": "***",
+      "useDefaultCredentials": false,
+      "smtpClient": 0,
+      "isDefault": true,
+      "isOrganizationDefault": false,
+      "isProjectFallback": false,
+      "defaultForOrganizationIds": [],
+      "isInbound": false,
+      "isPlatformManaged": true,
+      "provider": 0,
+      "isEnableSnsConfiguration": false,
+      "authenticationType": 0,
+      "securityMode": 0,
+      "isClientSecretConfigured": false,
+      "itemId": "ee01ceae-6332-4e83-b5f3-92a5abd9b326",
+      "createdDate": "2024-11-04T06:22:03.983Z",
+      "lastUpdatedDate": "2024-11-04T06:22:03.983Z",
+      "createdBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+      "language": null,
+      "lastUpdatedBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+      "organizationId": "default",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{"type":"step_started","step":"T01"}
+{"type":"schema","name":"Customer","what":"created"}
+{"type":"schema","name":"Site","what":"created"}
+{"type":"schema","name":"Equipment","what":"created"}
+{"type":"schema","name":"Part","what":"created"}
+{"type":"schema","name":"StockChange","what":"created"}
+{"type":"schema","name":"Job","what":"created"}
+{"type":"schema","name":"ChecklistItem","what":"created"}
+{"type":"schema","name":"TimelineEntry","what":"created"}
+{"type":"schema","name":"HoursEntry","what":"created"}
+{"type":"schema","name":"PartUsed","what":"created"}
+{"type":"schema","name":"Note","what":"created"}
+{"type":"schema","name":"Invoice","what":"created"}
+{"type":"schema","name":"InvoiceLine","what":"created"}
+{"type":"project_change","text":"Roles created: Dispatcher, Technician, Manager"}
+{"type":"project_change","text":"Sign-in client registered for FixFlow with all three redirect addresses"}
+{"type":"check_verified","check":"AC-01 AC1","by":"ran","how":"studio-check on built app: / showed PASS see \"Sign in\" and PASS no-see \"Create an account\", exactly one sign-in button; no account creation anywhere"}
+{"type":"check_verified","check":"AC-01 AC2","by":"ran","how":"ran real roles logic under jsdom: appRolesFromUser({roles:[technician]}) returns technician, and HomeRedirect sends technician-only users to /my-jobs (code path read in routes.tsx HomeRedirect)"}
+{"type":"check_verified","check":"AC-01 AC3","by":"ran","how":"ran hasAppRole with [] and a foreign role: both false, so routes.tsx renders NotAllowedPage with \"FixFlow is for invited people. Ask your manager for access.\""}
+{"type":"check_verified","check":"CU-01 AC1","by":"ran","how":"ran matchesSearch with real module: typing \"north\" matched only name/contact/phone/email containing north (a,b,c,d), excluded e"}
+{"type":"check_verified","check":"CU-01 AC2","by":"ran","how":"read CustomerForm.handleSubmit: empty trimmed name sets errors.name to \"Give the customer a name.\" and save is blocked"}
+{"type":"check_verified","check":"CU-01 AC3","by":"ran","how":"ran filterCustomersByIds with a technician job-customer set: list narrows to only customers on their jobs (a,b)"}
+{"type":"check_verified","check":"PT-01 AC1","by":"ran","how":"ran isLowStock + filter: low-only keeps parts with stock<=reorder (p1,p3) and each renders the Low stock flag in PartsScreen"}
+{"type":"check_verified","check":"PT-01 AC2","by":"ran","how":"ran isLowStock(stock 4, reorder 5)=true and lowStockSentence(1)=\"1 part at or below its reorder level.\"; PartsScreen shows that sentence and the flag"}
+{"type":"step_done","step":"T01"}

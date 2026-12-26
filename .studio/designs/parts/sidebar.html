@@ -1,0 +1,35 @@
+<style>
+  .ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-scale, 1)); padding: calc(16px * var(--space-scale, 1)) calc(12px * var(--space-scale, 1)); border-right: 1px solid hsl(var(--border)); background: hsl(var(--card)); min-height: 100vh; }
+  .ff-side-brand { display: flex; align-items: center; gap: calc(8px * var(--space-scale, 1)); padding: calc(4px * var(--space-scale, 1)) calc(6px * var(--space-scale, 1)); font-family: var(--font-heading); font-weight: 700; font-size: 17px; letter-spacing: -0.03em; }
+  .ff-side-mark { width: 22px; height: 22px; border-radius: 4px; background: hsl(var(--foreground)); display: inline-flex; align-items: center; justify-content: center; color: hsl(var(--background)); font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; font-weight: 600; }
+  .ff-side .ds-nav { flex-direction: column; align-items: stretch; gap: 1px; }
+  .ff-side .ds-nav-item { font-size: 13px; }
+  .ff-side .ds-brand-text { color: hsl(var(--foreground)); }
+  .ff-side-count { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; color: hsl(var(--muted-foreground)); }
+  .ff-side-foot { margin-top: auto; display: flex; flex-direction: column; gap: calc(8px * var(--space-scale, 1)); padding-top: calc(12px * var(--space-scale, 1)); border-top: 1px solid hsl(var(--border)); }
+  .ff-side-foot .ds-btn { justify-content: flex-start; }
+  @media (max-width: 900px) { .ff-side { display: none; } }
+</style>
+<aside class="ff-side" data-eid="e1">
+  <a class="ff-side-brand ds-brand-link" data-goto="dashboard" data-eid="e2">
+    <span class="ff-side-mark" aria-hidden="true" data-eid="e3">FF</span>
+    <span class="ds-brand-text" data-eid="e4">FixFlow</span>
+  </a>
+  <nav class="ds-nav" aria-label="Main menu" data-eid="e5">
+    <a class="ds-nav-item" data-goto="dashboard" data-eid="e6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a>
+    <a class="ds-nav-item ds-active" data-goto="dispatch" data-eid="e7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="10" rx="1"/><rect x="17" y="4" width="4" height="13" rx="1"/></svg>Dispatch</a>
+    <a class="ds-nav-item" data-goto="calendar" data-eid="e8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendar</a>
+    <a class="ds-nav-item" data-goto="jobs" data-eid="e9"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Jobs<span class="ds-spacer" data-eid="e10"></span><span class="ff-side-count" data-sample data-eid="e11">12</span></a>
+    <a class="ds-nav-item" data-goto="customers" data-eid="e12"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a5 5 0 0 1 3.5 6"/></svg>Customers</a>
+    <a class="ds-nav-item" data-goto="parts" data-eid="e13"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-2.1Z"/></svg>Parts</a>
+    <a class="ds-nav-item" data-goto="invoices" data-eid="e14"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z"/><path d="M9 8h6M9 12h6"/></svg>Invoices</a>
+    <a class="ds-nav-item" data-goto="my-jobs" data-eid="e15"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 7h4"/></svg>My jobs</a>
+  </nav>
+  <div class="ff-side-foot" data-eid="e16">
+    <div class="ds-user" data-eid="e17">
+      <span class="ds-avatar" data-sample data-eid="e18">MH</span>
+      <span class="ds-user-text" data-eid="e19"><b class="ds-user-name" data-sample="me.name">Mira Hald</b><span class="ds-user-role" data-sample="me.role" data-eid="e20">Manager</span></span>
+    </div>
+    <a class="ds-btn ds-btn-ghost ds-btn-sm" data-goto="sign-in" data-eid="e21"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 12H3M6 8l-3 4 3 4"/></svg>Sign out</a>
+  </div>
+</aside>

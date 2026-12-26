@@ -1,0 +1,23 @@
+{
+  "schemaName": "Invoice",
+  "collectionName": "Invoices",
+  "schemaType": 1,
+  "fields": [
+    { "name": "number", "type": "String", "isArray": false },
+    { "name": "jobId", "type": "String", "isArray": false },
+    { "name": "jobTitle", "type": "String", "isArray": false },
+    { "name": "customerId", "type": "String", "isArray": false },
+    { "name": "customerName", "type": "String", "isArray": false },
+    { "name": "labourHours", "type": "Float", "isArray": false },
+    { "name": "hourlyRate", "type": "Float", "isArray": false },
+    { "name": "subtotal", "type": "Float", "isArray": false },
+    { "name": "taxRate", "type": "Float", "isArray": false },
+    { "name": "taxAmount", "type": "Float", "isArray": false },
+    { "name": "total", "type": "Float", "isArray": false },
+    { "name": "status", "type": "String", "isArray": false },
+    { "name": "invoiceDate", "type": "DateTime", "isArray": false },
+    { "name": "paidOn", "type": "DateTime", "isArray": false },
+    { "name": "paidByName", "type": "String", "isArray": false },
+    { "name": "createdByName", "type": "String", "isArray": false }
+  ]
+}

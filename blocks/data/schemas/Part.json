@@ -1,0 +1,11 @@
+{
+  "schemaName": "Part",
+  "collectionName": "Parts",
+  "schemaType": 1,
+  "fields": [
+    { "name": "name", "type": "String", "isArray": false },
+    { "name": "stockCount", "type": "Int", "isArray": false },
+    { "name": "reorderLevel", "type": "Int", "isArray": false },
+    { "name": "price", "type": "Float", "isArray": false }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaName": "Customer",
+  "collectionName": "Customers",
+  "schemaType": 1,
+  "fields": [
+    { "name": "name", "type": "String", "isArray": false },
+    { "name": "contactName", "type": "String", "isArray": false },
+    { "name": "phone", "type": "String", "isArray": false },
+    { "name": "email", "type": "String", "isArray": false },
+    { "name": "notes", "type": "String", "isArray": false }
+  ]
+}

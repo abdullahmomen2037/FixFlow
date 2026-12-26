@@ -1,0 +1,104 @@
+import { useEffect, useState } from "react";
+import type { ReactNode } from "react";
+import { AppShell } from "../layout/AppShell";
+import { RequireAuth } from "./guards";
+import { CallbackPage } from "../../features/auth/CallbackPage";
+import { LoginPage } from "../../features/auth/LoginPage";
+import { NotFoundPage } from "../../features/auth/NotFoundPage";
+import { NotAllowedPage } from "../../features/auth/NotAllowedPage";
+import { useCurrentUser } from "../../features/profile/useCurrentUser";
+import { appRolesFromUser } from "../../lib/roles";
+import type { AppRoleSlug } from "../../lib/roles";
+import { MarketingHome } from "../../features/home/MarketingHome";
+import { CustomersScreen } from "../../features/customers/CustomersScreen";
+import { PartsScreen } from "../../features/parts/PartsScreen";
+
+type RouteDef = { path: string; node: (onNavigate: (path: string) => void) => ReactNode; roles?: AppRoleSlug[] };
+
+const ROUTES: RouteDef[] = [
+  { path: "/", node: () => <HomeRedirect /> },
+  { path: "/customers", node: (nav) => <CustomersScreen onNavigate={nav} />, roles: ["dispatcher", "manager", "technician"] },
+  { path: "/parts", node: () => <PartsScreen />, roles: ["dispatcher", "manager", "technician"] }
+];
+
+function HomeRedirect() {
+  const me = useCurrentUser();
+  const roles = appRolesFromUser(me.data?.data);
+  const staffOnly = roles.includes("technician") && !roles.includes("dispatcher") && !roles.includes("manager");
+  const target = staffOnly ? "/my-jobs" : "/dashboard";
+  useEffect(() => {
+    window.history.replaceState({}, "", target);
+    window.dispatchEvent(new PopStateEvent("popstate"));
+  }, [target]);
+  return null;
+}
+
+export function AppRouter() {
+  const [path, setPath] = useState(() => window.location.pathname);
+  const [search, setSearch] = useState(() => window.location.search);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setPath(window.location.pathname);
+      setSearch(window.location.search);
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  function navigate(nextPath: string) {
+    const [nextPathname = "/", queryString = ""] = nextPath.split("?");
+    window.history.pushState({}, "", nextPath);
+    setPath(nextPathname);
+    setSearch(queryString ? `?${queryString}` : "");
+  }
+
+  if (path === "/login/callback") return <CallbackPage onNavigate={navigate} />;
+  if (path === "/login") return <LoginPage />;
+  if (path === "/" || path === "") {
+    return <MarketingHome onNavigate={navigate} />;
+  }
+
+  return (
+    <RequireAuth currentPath={path} onNavigate={navigate}>
+      <GuardedPage path={path} search={search} navigate={navigate} />
+    </RequireAuth>
+  );
+}
+
+function GuardedPage({ path, search, navigate }: { path: string; search: string; navigate: (path: string) => void }) {
+  const me = useCurrentUser();
+  const roles = appRolesFromUser(me.data?.data);
+  void search;
+
+  if (me.isLoading) return null;
+  // Signed in but with none of this app's roles.
+  if (roles.length === 0) {
+    return <NotAllowedPage />;
+  }
+
+  const route = matchRoute(path);
+  if (!route) {
+    return (
+      <AppShell activePath={path} onNavigate={navigate}>
+        <NotFoundPage onNavigate={navigate} />
+      </AppShell>
+    );
+  }
+
+  if (route.roles && !route.roles.some((role) => roles.includes(role))) {
+    return <NotAllowedPage />;
+  }
+
+  return (
+    <AppShell activePath={path} onNavigate={navigate}>
+      {route.node(navigate)}
+    </AppShell>
+  );
+}
+
+function matchRoute(path: string): RouteDef | undefined {
+  const exact = ROUTES.find((route) => route.path === path);
+  if (exact) return exact;
+  return ROUTES.find((route) => route.path !== "/" && path.startsWith(`${route.path}/`));
+}

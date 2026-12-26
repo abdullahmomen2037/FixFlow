@@ -1,0 +1,20 @@
+{
+  "schemaName": "Job",
+  "collectionName": "Jobs",
+  "schemaType": 1,
+  "fields": [
+    { "name": "title", "type": "String", "isArray": false },
+    { "name": "customerId", "type": "String", "isArray": false },
+    { "name": "customerName", "type": "String", "isArray": false },
+    { "name": "equipmentId", "type": "String", "isArray": false },
+    { "name": "equipmentName", "type": "String", "isArray": false },
+    { "name": "priority", "type": "String", "isArray": false },
+    { "name": "dueDate", "type": "String", "isArray": false },
+    { "name": "scheduledStart", "type": "DateTime", "isArray": false },
+    { "name": "durationMinutes", "type": "Int", "isArray": false },
+    { "name": "technicianId", "type": "String", "isArray": false },
+    { "name": "technicianName", "type": "String", "isArray": false },
+    { "name": "status", "type": "String", "isArray": false },
+    { "name": "doneDate", "type": "DateTime", "isArray": false }
+  ]
+}

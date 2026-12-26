@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "cliVersion": "0.13.1",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-26T22:21:53.315Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "Pa31dc0b992a14d62b96582d8660313cd",
+    "service": "iam"
+  },
+  "data": [
+    {
+      "resourceGroup": "blocks-os",
+      "count": 130
+    },
+    {
+      "resourceGroup": "blocks-iam",
+      "count": 34
+    },
+    {
+      "resourceGroup": "blocks-release",
+      "count": 26
+    }
+  ]
+}

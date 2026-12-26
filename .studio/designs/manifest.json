@@ -1,0 +1,68 @@
+{
+  "plan": 1,
+  "screens": [
+    {
+      "key": "dashboard",
+      "name": "Dashboard",
+      "route": "/dashboard",
+      "purpose": "Manager\u0027s and dispatcher\u0027s figures for a chosen date range: Open jobs, Overdue jobs, Average time to finish and Revenue in one row of plain numbers, the date range filter with Apply, Revenue by month ",
+      "features": [
+        "DB-01"
+      ],
+      "parts": [
+        "header",
+        "sidebar"
+      ],
+      "links": [
+        "jobs"
+      ],
+      "file": "screens/dashboard.html",
+      "changedByThisPlan": true,
+      "situations": [
+        {
+          "name": "not-allowed",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        },
+        {
+          "name": "empty",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "key": "header",
+      "name": "Header",
+      "route": "",
+      "purpose": "FixFlow name, menu button on small screens, current page, the colour-mode switch and the account menu with Sign out, sitting on a 3px black rule",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/header.html",
+      "changedByThisPlan": true
+    },
+    {
+      "key": "sidebar",
+      "name": "Sidebar",
+      "route": "",
+      "purpose": "Main menu (Dashboard, Dispatch, Calendar, Jobs, Customers, Parts, Invoices, My jobs, shown by role) with the signed-in person and their role at the bottom",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/sidebar.html",
+      "changedByThisPlan": true
+    },
+    {
+      "key": "footer",
+      "name": "Footer",
+      "route": "",
+      "purpose": "A single line with the colour-mode switch on the signed-out sign-in page",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/footer.html",
+      "changedByThisPlan": true
+    }
+  ]
+}

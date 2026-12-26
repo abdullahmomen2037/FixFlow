@@ -1,0 +1,10 @@
+{
+  "schemaName": "Note",
+  "collectionName": "Notes",
+  "schemaType": 1,
+  "fields": [
+    { "name": "jobId", "type": "String", "isArray": false },
+    { "name": "text", "type": "String", "isArray": false },
+    { "name": "authorName", "type": "String", "isArray": false }
+  ]
+}

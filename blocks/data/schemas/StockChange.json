@@ -1,0 +1,11 @@
+{
+  "schemaName": "StockChange",
+  "collectionName": "StockChanges",
+  "schemaType": 1,
+  "fields": [
+    { "name": "partId", "type": "String", "isArray": false },
+    { "name": "delta", "type": "Int", "isArray": false },
+    { "name": "reason", "type": "String", "isArray": false },
+    { "name": "changedByName", "type": "String", "isArray": false }
+  ]
+}

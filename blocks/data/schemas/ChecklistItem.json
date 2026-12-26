@@ -1,0 +1,12 @@
+{
+  "schemaName": "ChecklistItem",
+  "collectionName": "ChecklistItems",
+  "schemaType": 1,
+  "fields": [
+    { "name": "jobId", "type": "String", "isArray": false },
+    { "name": "label", "type": "String", "isArray": false },
+    { "name": "ticked", "type": "Boolean", "isArray": false },
+    { "name": "position", "type": "Int", "isArray": false },
+    { "name": "tickedByName", "type": "String", "isArray": false }
+  ]
+}

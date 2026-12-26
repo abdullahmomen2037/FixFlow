@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "cliVersion": "0.13.1",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-26T22:21:53.315Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "Pa31dc0b992a14d62b96582d8660313cd",
+    "service": "iam"
+  },
+  "data": [
+    {
+      "name": "System User",
+      "slug": "clouduser",
+      "ancestorRoleSlugs": [],
+      "parentRoleSlug": null,
+      "canCreateOwn": true,
+      "description": "Default role assigned to cloud platform users. Grants the standard set of operational permissions needed to interact with tenant resources in the Blocks cloud environment.",
+      "count": 146,
+      "createdFromDefault": false,
+      "isArchived": false,
+      "itemId": "4d6f9ad6-e42d-4e0e-b095-3821e6ac4df5",
+      "createdDate": "2025-10-28T12:10:49.513Z",
+      "lastUpdatedDate": "2026-07-12T10:21:10.256Z",
+      "createdBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+      "language": null,
+      "lastUpdatedBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+      "organizationId": "default",
+      "tags": []
+    }
+  ]
+}

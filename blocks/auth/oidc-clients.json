@@ -1,0 +1,82 @@
+{
+  "_meta": {
+    "cliVersion": "0.13.1",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-26T22:21:53.315Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "Pa31dc0b992a14d62b96582d8660313cd",
+    "service": "auth"
+  },
+  "data": {
+    "oIDCClientCredentials": [
+      {
+        "clientId": "7588e5e7-cf6a-4762-be24-6f88026bb478",
+        "redirectUris": [
+          "https://Pa31dc0b992a14d62b96582d8660313cd-27674db5-bfb0-43d6-b5fc-bb39cd5fdc07.slsblx.com/login/callback",
+          "https://pa31dc0b992a14d62b96582d8660313cd-27674db5-bfb0-43d6-b5fc-bb39cd5fdc07.slsblx.com:5173/login/callback",
+          "https://dev-studio.blocksdevelopers.com/api/CodeApps/Pa31dc0b992a14d62b96582d8660313cd/27674db5-bfb0-43d6-b5fc-bb39cd5fdc07/preview/login/callback"
+        ],
+        "postLogoutRedirectUris": [],
+        "allowedScopes": [
+          "offline_access"
+        ],
+        "allowedResponseTypes": [
+          "code"
+        ],
+        "clientName": "FixFlow",
+        "tokenEndpointAuthMethod": "none",
+        "requirePkce": true,
+        "requireConsent": false,
+        "frontChannelLogoutUri": null,
+        "backChannelLogoutUri": null,
+        "isAutoRedirect": true,
+        "externalDiscoveryEndpoint": "https://dev-iam.blocksdevelopers.com/Pa31dc0b992a14d62b96582d8660313cd/.well-known/openid-configuration",
+        "isActive": true,
+        "loginMode": null,
+        "clientType": "public",
+        "useTokensCookie": true,
+        "requireMfa": false,
+        "allowedMfaMethods": null,
+        "isDeviceFlowClient": false,
+        "scope": "offline_access",
+        "clientDisplayName": "FixFlow",
+        "registerAsIdentityProvider": true,
+        "tokenLifetimes": null,
+        "loginPolicy": null,
+        "itemId": "7588e5e7-cf6a-4762-be24-6f88026bb478",
+        "createdDate": "2026-12-26T22:21:14.285Z",
+        "lastUpdatedDate": "2026-12-26T22:21:14.285Z",
+        "createdBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+        "language": null,
+        "lastUpdatedBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+        "organizationId": "default",
+        "tags": [],
+        "read": {
+          "roles": [],
+          "userIds": [
+            "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac"
+          ],
+          "permissions": []
+        },
+        "update": {
+          "roles": [],
+          "userIds": [
+            "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac"
+          ],
+          "permissions": []
+        },
+        "delete": {
+          "roles": [],
+          "userIds": [
+            "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac"
+          ],
+          "permissions": []
+        }
+      }
+    ],
+    "loginPolicies": {},
+    "errors": null,
+    "isSuccess": true
+  }
+}

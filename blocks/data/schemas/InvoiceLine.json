@@ -1,0 +1,12 @@
+{
+  "schemaName": "InvoiceLine",
+  "collectionName": "InvoiceLines",
+  "schemaType": 1,
+  "fields": [
+    { "name": "invoiceId", "type": "String", "isArray": false },
+    { "name": "description", "type": "String", "isArray": false },
+    { "name": "quantity", "type": "Float", "isArray": false },
+    { "name": "unitPrice", "type": "Float", "isArray": false },
+    { "name": "position", "type": "Int", "isArray": false }
+  ]
+}

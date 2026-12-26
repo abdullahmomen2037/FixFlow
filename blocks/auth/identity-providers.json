@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "cliVersion": "0.13.1",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-26T22:21:53.315Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "Pa31dc0b992a14d62b96582d8660313cd",
+    "service": "auth"
+  },
+  "data": {
+    "data": [
+      {
+        "domains": [],
+        "provider": "fixflow",
+        "providerType": "blocks-oidc",
+        "protocol": "oidc",
+        "displayName": "FixFlow",
+        "isActive": true,
+        "clientId": "7588e5e7-cf6a-4762-be24-6f88026bb478",
+        "issuer": "https://dev-iam.blocksdevelopers.com/Pa31dc0b992a14d62b96582d8660313cd",
+        "authorizationUrl": "https://dev-iam.blocksdevelopers.com/api/oidc/authorize?tenant_id=Pa31dc0b992a14d62b96582d8660313cd",
+        "tokenUrl": "https://dev-iam.blocksdevelopers.com/api/oidc/token?tenant_id=Pa31dc0b992a14d62b96582d8660313cd",
+        "userInfoUrl": "https://dev-iam.blocksdevelopers.com/api/auth/userinfo?tenant_id=Pa31dc0b992a14d62b96582d8660313cd",
+        "jwksUri": "https://dev-iam.blocksdevelopers.com/Pa31dc0b992a14d62b96582d8660313cd/.well-known/jwks.json",
+        "wellKnownUrl": "https://dev-iam.blocksdevelopers.com/Pa31dc0b992a14d62b96582d8660313cd/.well-known/openid-configuration",
+        "redirectUris": [
+          "https://Pa31dc0b992a14d62b96582d8660313cd-27674db5-bfb0-43d6-b5fc-bb39cd5fdc07.slsblx.com/login/callback",
+          "https://pa31dc0b992a14d62b96582d8660313cd-27674db5-bfb0-43d6-b5fc-bb39cd5fdc07.slsblx.com:5173/login/callback",
+          "https://dev-studio.blocksdevelopers.com/api/CodeApps/Pa31dc0b992a14d62b96582d8660313cd/27674db5-bfb0-43d6-b5fc-bb39cd5fdc07/preview/login/callback"
+        ],
+        "scope": "offline_access",
+        "responseType": "code",
+        "grantTypes": [
+          "authorization_code",
+          "refresh_token"
+        ],
+        "requirePkce": true,
+        "tokenEndpointAuthMethod": "none",
+        "initialRoles": [],
+        "initialPermissions": [],
+        "icon": null,
+        "teamId": null,
+        "keyId": null,
+        "appleAudience": null,
+        "itemId": "303c2423-adf2-447a-9a59-b5a782062c24",
+        "createdDate": "2026-12-26T22:21:14.483Z",
+        "lastUpdatedDate": "2026-12-26T22:21:14.483Z",
+        "createdBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+        "language": null,
+        "lastUpdatedBy": "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac",
+        "organizationId": "default",
+        "tags": [],
+        "read": {
+          "roles": [],
+          "userIds": [
+            "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac"
+          ],
+          "permissions": []
+        },
+        "update": {
+          "roles": [],
+          "userIds": [
+            "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac"
+          ],
+          "permissions": []
+        },
+        "delete": {
+          "roles": [],
+          "userIds": [
+            "9e26acf2-5ecd-4e4c-a75d-fde7a7136dac"
+          ],
+          "permissions": []
+        }
+      }
+    ],
+    "isSuccess": true
+  }
+}

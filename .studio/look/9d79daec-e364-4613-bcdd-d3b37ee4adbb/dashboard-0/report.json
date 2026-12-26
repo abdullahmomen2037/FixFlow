@@ -1,0 +1,3881 @@
+{
+  "version": 1,
+  "target": ".studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-26T22:20:27.420Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 1695,
+        "title": "Dashboard",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 315,
+            "y": 316,
+            "width": 59,
+            "height": 30
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 52
+          },
+          "page": {
+            "x": 16,
+            "y": 107,
+            "width": 358,
+            "height": 1588
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 3,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1695
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 120
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 124
+          },
+          "content": {
+            "left": 16,
+            "right": 313
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 274,
+            "width": 358,
+            "height": 72
+          },
+          "content": {
+            "left": 19,
+            "right": 374
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Revenue by month",
+          "box": {
+            "x": 16,
+            "y": 771,
+            "width": 358,
+            "height": 257
+          },
+          "content": {
+            "left": 33,
+            "right": 353
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Jobs per technician",
+          "box": {
+            "x": 16,
+            "y": 1047,
+            "width": 358,
+            "height": 172
+          },
+          "content": {
+            "left": 33,
+            "right": 357
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 1293,
+            "width": 551,
+            "height": 363
+          },
+          "content": {
+            "left": 29,
+            "right": 556
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dispatch",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Calendar",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "This week",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "This month",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Last month",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Custom",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Apply",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "All invoices",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "All jobs",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Past due and still open"
+        },
+        {
+          "target": "invoices",
+          "text": "All invoices"
+        },
+        {
+          "target": "jobs",
+          "text": "All jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "This week",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "This month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Last month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Custom",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Apply",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Revenue by month",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Jobs per technician",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Overdue jobs",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 5,
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Dispatch",
+        "Calendar",
+        "This week",
+        "This month",
+        "Last month",
+        "Custom",
+        "1 Oct 2025 – 31 Oct 2025",
+        "Apply",
+        "Open jobs",
+        "27",
+        "Not yet Done or Invoiced",
+        "Overdue jobs",
+        "4",
+        "jobs",
+        "Past due and still open",
+        "Average time to finish",
+        "2.4",
+        "days",
+        "From job created to Done",
+        "Revenue",
+        "€4,860.00",
+        "Paid invoices, this month",
+        "Revenue by month",
+        "Paid invoices · last 6 months",
+        "All invoices",
+        "€2,640",
+        "€3,120",
+        "€1,980",
+        "€4,200",
+        "€3,480",
+        "€4,860",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Jobs per technician",
+        "In range",
+        "Sam Pike",
+        "9",
+        "Ada Nunes",
+        "7",
+        "Ray Okoro",
+        "5",
+        "Unassigned",
+        "2",
+        "Overdue jobs",
+        "All jobs",
+        "Job",
+        "Customer",
+        "Technician",
+        "Due date",
+        "Status",
+        "Lift 2 door sensor fault",
+        "Civic Lifts",
+        "Ada Nunes",
+        "20 Oct 2025",
+        "In progress",
+        "Generator won't hold load",
+        "Marlow Cold Store",
+        "Ray Okoro",
+        "21 Oct 2025",
+        "Waiting for parts",
+        "Split unit icing over",
+        "Northgate Estates",
+        "Sam Pike",
+        "22 Oct 2025",
+        "Assigned",
+        "Quarterly AC service, rooftop units",
+        "Pier 9 Hotel",
+        "Unassigned",
+        "23 Oct 2025",
+        "New"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "parts",
+            "name": "the Parts link"
+          },
+          {
+            "target": "invoices",
+            "name": "the Invoices link"
+          },
+          {
+            "target": "my-jobs",
+            "name": "the My jobs link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - text: Dispatch Calendar\n  - tablist \"Date range\":\n    - tab \"This week\"\n    - tab \"This month\" [selected]\n    - tab \"Last month\"\n    - tab \"Custom\"\n  - text: 1 Oct 2025 – 31 Oct 2025\n  - button \"Apply\"\n  - text: Open jobs 27 Not yet Done or Invoiced Overdue jobs 4jobs Past due and still open Average time to finish 2.4days From job created to Done Revenue €4,860.00 Paid invoices, this month\n  - heading \"Revenue by month\" [level=2]\n  - text: Paid invoices · last 6 months All invoices May Jun Jul Aug Sep Oct\n  - heading \"Jobs per technician\" [level=2]\n  - text: In range Sam Pike 9 Ada Nunes 7 Ray Okoro 5 Unassigned 2\n  - heading \"Overdue jobs\" [level=2]\n  - text: All jobs\n  - table:\n    - rowgroup:\n      - row \"Job Customer Technician Due date Status\":\n        - columnheader \"Job\"\n        - columnheader \"Customer\"\n        - columnheader \"Technician\"\n        - columnheader \"Due date\"\n        - columnheader \"Status\"\n    - rowgroup:\n      - row \"Lift 2 door sensor fault Civic Lifts Ada Nunes 20 Oct 2025 In progress\":\n        - cell \"Lift 2 door sensor fault\"\n        - cell \"Civic Lifts\"\n        - cell \"Ada Nunes\"\n        - cell \"20 Oct 2025\"\n        - cell \"In progress\"\n      - row \"Generator won't hold load Marlow Cold Store Ray Okoro 21 Oct 2025 Waiting for parts\":\n        - cell \"Generator won't hold load\"\n        - cell \"Marlow Cold Store\"\n        - cell \"Ray Okoro\"\n        - cell \"21 Oct 2025\"\n        - cell \"Waiting for parts\"\n      - row \"Split unit icing over Northgate Estates Sam Pike 22 Oct 2025 Assigned\":\n        - cell \"Split unit icing over\"\n        - cell \"Northgate Estates\"\n        - cell \"Sam Pike\"\n        - cell \"22 Oct 2025\"\n        - cell \"Assigned\"\n      - row \"Quarterly AC service, rooftop units Pier 9 Hotel Unassigned 23 Oct 2025 New\":\n        - cell \"Quarterly AC service, rooftop units\"\n        - cell \"Pier 9 Hotel\"\n        - cell \"Unassigned\"\n        - cell \"23 Oct 2025\"\n        - cell \"New\"",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 1695,
+        "title": "Dashboard",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 315,
+            "y": 316,
+            "width": 59,
+            "height": 30
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 52
+          },
+          "page": {
+            "x": 16,
+            "y": 107,
+            "width": 358,
+            "height": 1588
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 3,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1695
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 55
+          },
+          "content": {
+            "left": 25,
+            "right": 120
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 16,
+            "y": 126,
+            "width": 358,
+            "height": 124
+          },
+          "content": {
+            "left": 16,
+            "right": 313
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 274,
+            "width": 358,
+            "height": 72
+          },
+          "content": {
+            "left": 19,
+            "right": 374
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Revenue by month",
+          "box": {
+            "x": 16,
+            "y": 771,
+            "width": 358,
+            "height": 257
+          },
+          "content": {
+            "left": 33,
+            "right": 353
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Jobs per technician",
+          "box": {
+            "x": 16,
+            "y": 1047,
+            "width": 358,
+            "height": 172
+          },
+          "content": {
+            "left": 33,
+            "right": 357
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 17,
+            "y": 1293,
+            "width": 551,
+            "height": 363
+          },
+          "content": {
+            "left": 29,
+            "right": 556
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dispatch",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "Calendar",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "This week",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "This month",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Last month",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Custom",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Apply",
+            "primary": false,
+            "radius": 4,
+            "background": "#818181",
+            "part": null
+          },
+          {
+            "name": "All invoices",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "All jobs",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Past due and still open"
+        },
+        {
+          "target": "invoices",
+          "text": "All invoices"
+        },
+        {
+          "target": "jobs",
+          "text": "All jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "This week",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "This month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Last month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Custom",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Apply",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Revenue by month",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Jobs per technician",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Overdue jobs",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 5,
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Dispatch",
+        "Calendar",
+        "This week",
+        "This month",
+        "Last month",
+        "Custom",
+        "1 Oct 2025 – 31 Oct 2025",
+        "Apply",
+        "Open jobs",
+        "27",
+        "Not yet Done or Invoiced",
+        "Overdue jobs",
+        "4",
+        "jobs",
+        "Past due and still open",
+        "Average time to finish",
+        "2.4",
+        "days",
+        "From job created to Done",
+        "Revenue",
+        "€4,860.00",
+        "Paid invoices, this month",
+        "Revenue by month",
+        "Paid invoices · last 6 months",
+        "All invoices",
+        "€2,640",
+        "€3,120",
+        "€1,980",
+        "€4,200",
+        "€3,480",
+        "€4,860",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Jobs per technician",
+        "In range",
+        "Sam Pike",
+        "9",
+        "Ada Nunes",
+        "7",
+        "Ray Okoro",
+        "5",
+        "Unassigned",
+        "2",
+        "Overdue jobs",
+        "All jobs",
+        "Job",
+        "Customer",
+        "Technician",
+        "Due date",
+        "Status",
+        "Lift 2 door sensor fault",
+        "Civic Lifts",
+        "Ada Nunes",
+        "20 Oct 2025",
+        "In progress",
+        "Generator won't hold load",
+        "Marlow Cold Store",
+        "Ray Okoro",
+        "21 Oct 2025",
+        "Waiting for parts",
+        "Split unit icing over",
+        "Northgate Estates",
+        "Sam Pike",
+        "22 Oct 2025",
+        "Assigned",
+        "Quarterly AC service, rooftop units",
+        "Pier 9 Hotel",
+        "Unassigned",
+        "23 Oct 2025",
+        "New"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "parts",
+            "name": "the Parts link"
+          },
+          {
+            "target": "invoices",
+            "name": "the Invoices link"
+          },
+          {
+            "target": "my-jobs",
+            "name": "the My jobs link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - text: Dispatch Calendar\n  - tablist \"Date range\":\n    - tab \"This week\"\n    - tab \"This month\" [selected]\n    - tab \"Last month\"\n    - tab \"Custom\"\n  - text: 1 Oct 2025 – 31 Oct 2025\n  - button \"Apply\"\n  - text: Open jobs 27 Not yet Done or Invoiced Overdue jobs 4jobs Past due and still open Average time to finish 2.4days From job created to Done Revenue €4,860.00 Paid invoices, this month\n  - heading \"Revenue by month\" [level=2]\n  - text: Paid invoices · last 6 months All invoices May Jun Jul Aug Sep Oct\n  - heading \"Jobs per technician\" [level=2]\n  - text: In range Sam Pike 9 Ada Nunes 7 Ray Okoro 5 Unassigned 2\n  - heading \"Overdue jobs\" [level=2]\n  - text: All jobs\n  - table:\n    - rowgroup:\n      - row \"Job Customer Technician Due date Status\":\n        - columnheader \"Job\"\n        - columnheader \"Customer\"\n        - columnheader \"Technician\"\n        - columnheader \"Due date\"\n        - columnheader \"Status\"\n    - rowgroup:\n      - row \"Lift 2 door sensor fault Civic Lifts Ada Nunes 20 Oct 2025 In progress\":\n        - cell \"Lift 2 door sensor fault\"\n        - cell \"Civic Lifts\"\n        - cell \"Ada Nunes\"\n        - cell \"20 Oct 2025\"\n        - cell \"In progress\"\n      - row \"Generator won't hold load Marlow Cold Store Ray Okoro 21 Oct 2025 Waiting for parts\":\n        - cell \"Generator won't hold load\"\n        - cell \"Marlow Cold Store\"\n        - cell \"Ray Okoro\"\n        - cell \"21 Oct 2025\"\n        - cell \"Waiting for parts\"\n      - row \"Split unit icing over Northgate Estates Sam Pike 22 Oct 2025 Assigned\":\n        - cell \"Split unit icing over\"\n        - cell \"Northgate Estates\"\n        - cell \"Sam Pike\"\n        - cell \"22 Oct 2025\"\n        - cell \"Assigned\"\n      - row \"Quarterly AC service, rooftop units Pier 9 Hotel Unassigned 23 Oct 2025 New\":\n        - cell \"Quarterly AC service, rooftop units\"\n        - cell \"Pier 9 Hotel\"\n        - cell \"Unassigned\"\n        - cell \"23 Oct 2025\"\n        - cell \"New\"",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1201,
+        "title": "Dashboard",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 126,
+            "width": 362,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 751,
+            "y": 206,
+            "width": 59,
+            "height": 30
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 52
+          },
+          "page": {
+            "x": 24,
+            "y": 107,
+            "width": 786,
+            "height": 1094
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 3,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1201
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 128
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 24,
+            "y": 126,
+            "width": 786,
+            "height": 54
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 204,
+            "width": 786,
+            "height": 34
+          },
+          "content": {
+            "left": 27,
+            "right": 810
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Revenue by month",
+          "box": {
+            "x": 24,
+            "y": 478,
+            "width": 786,
+            "height": 245
+          },
+          "content": {
+            "left": 41,
+            "right": 781
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Jobs per technician",
+          "box": {
+            "x": 24,
+            "y": 743,
+            "width": 786,
+            "height": 172
+          },
+          "content": {
+            "left": 41,
+            "right": 793
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 989,
+            "width": 784,
+            "height": 173
+          },
+          "content": {
+            "left": 37,
+            "right": 797
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dispatch",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Calendar",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "This week",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "This month",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Last month",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Custom",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Apply",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "All invoices",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "All jobs",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Past due and still open"
+        },
+        {
+          "target": "invoices",
+          "text": "All invoices"
+        },
+        {
+          "target": "jobs",
+          "text": "All jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "This week",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "This month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Last month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Custom",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Apply",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Revenue by month",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Jobs per technician",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Overdue jobs",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 5,
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Dispatch",
+        "Calendar",
+        "This week",
+        "This month",
+        "Last month",
+        "Custom",
+        "1 Oct 2025 – 31 Oct 2025",
+        "Apply",
+        "Open jobs",
+        "27",
+        "Not yet Done or Invoiced",
+        "Overdue jobs",
+        "4",
+        "jobs",
+        "Past due and still open",
+        "Average time to finish",
+        "2.4",
+        "days",
+        "From job created to Done",
+        "Revenue",
+        "€4,860.00",
+        "Paid invoices, this month",
+        "Revenue by month",
+        "Paid invoices · last 6 months",
+        "All invoices",
+        "€2,640",
+        "€3,120",
+        "€1,980",
+        "€4,200",
+        "€3,480",
+        "€4,860",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Jobs per technician",
+        "In range",
+        "Sam Pike",
+        "9",
+        "Ada Nunes",
+        "7",
+        "Ray Okoro",
+        "5",
+        "Unassigned",
+        "2",
+        "Overdue jobs",
+        "All jobs",
+        "Job",
+        "Customer",
+        "Technician",
+        "Due date",
+        "Status",
+        "Lift 2 door sensor fault",
+        "Civic Lifts",
+        "Ada Nunes",
+        "20 Oct 2025",
+        "In progress",
+        "Generator won't hold load",
+        "Marlow Cold Store",
+        "Ray Okoro",
+        "21 Oct 2025",
+        "Waiting for parts",
+        "Split unit icing over",
+        "Northgate Estates",
+        "Sam Pike",
+        "22 Oct 2025",
+        "Assigned",
+        "Quarterly AC service, rooftop units",
+        "Pier 9 Hotel",
+        "Unassigned",
+        "23 Oct 2025",
+        "New"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "parts",
+            "name": "the Parts link"
+          },
+          {
+            "target": "invoices",
+            "name": "the Invoices link"
+          },
+          {
+            "target": "my-jobs",
+            "name": "the My jobs link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - text: Dispatch Calendar\n  - tablist \"Date range\":\n    - tab \"This week\"\n    - tab \"This month\" [selected]\n    - tab \"Last month\"\n    - tab \"Custom\"\n  - text: 1 Oct 2025 – 31 Oct 2025\n  - button \"Apply\"\n  - text: Open jobs 27 Not yet Done or Invoiced Overdue jobs 4jobs Past due and still open Average time to finish 2.4days From job created to Done Revenue €4,860.00 Paid invoices, this month\n  - heading \"Revenue by month\" [level=2]\n  - text: Paid invoices · last 6 months All invoices May Jun Jul Aug Sep Oct\n  - heading \"Jobs per technician\" [level=2]\n  - text: In range Sam Pike 9 Ada Nunes 7 Ray Okoro 5 Unassigned 2\n  - heading \"Overdue jobs\" [level=2]\n  - text: All jobs\n  - table:\n    - rowgroup:\n      - row \"Job Customer Technician Due date Status\":\n        - columnheader \"Job\"\n        - columnheader \"Customer\"\n        - columnheader \"Technician\"\n        - columnheader \"Due date\"\n        - columnheader \"Status\"\n    - rowgroup:\n      - row \"Lift 2 door sensor fault Civic Lifts Ada Nunes 20 Oct 2025 In progress\":\n        - cell \"Lift 2 door sensor fault\"\n        - cell \"Civic Lifts\"\n        - cell \"Ada Nunes\"\n        - cell \"20 Oct 2025\"\n        - cell \"In progress\"\n      - row \"Generator won't hold load Marlow Cold Store Ray Okoro 21 Oct 2025 Waiting for parts\":\n        - cell \"Generator won't hold load\"\n        - cell \"Marlow Cold Store\"\n        - cell \"Ray Okoro\"\n        - cell \"21 Oct 2025\"\n        - cell \"Waiting for parts\"\n      - row \"Split unit icing over Northgate Estates Sam Pike 22 Oct 2025 Assigned\":\n        - cell \"Split unit icing over\"\n        - cell \"Northgate Estates\"\n        - cell \"Sam Pike\"\n        - cell \"22 Oct 2025\"\n        - cell \"Assigned\"\n      - row \"Quarterly AC service, rooftop units Pier 9 Hotel Unassigned 23 Oct 2025 New\":\n        - cell \"Quarterly AC service, rooftop units\"\n        - cell \"Pier 9 Hotel\"\n        - cell \"Unassigned\"\n        - cell \"23 Oct 2025\"\n        - cell \"New\"",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 1201,
+        "title": "Dashboard",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 126,
+            "width": 362,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 751,
+            "y": 206,
+            "width": 59,
+            "height": 30
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 52
+          },
+          "page": {
+            "x": 24,
+            "y": 107,
+            "width": 786,
+            "height": 1094
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 3,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": null,
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1201
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 55
+          },
+          "content": {
+            "left": 33,
+            "right": 128
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 24,
+            "y": 126,
+            "width": 786,
+            "height": 54
+          },
+          "content": {
+            "left": 24,
+            "right": 795
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 204,
+            "width": 786,
+            "height": 34
+          },
+          "content": {
+            "left": 27,
+            "right": 810
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Revenue by month",
+          "box": {
+            "x": 24,
+            "y": 478,
+            "width": 786,
+            "height": 245
+          },
+          "content": {
+            "left": 41,
+            "right": 781
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Jobs per technician",
+          "box": {
+            "x": 24,
+            "y": 743,
+            "width": 786,
+            "height": 172
+          },
+          "content": {
+            "left": 41,
+            "right": 793
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 25,
+            "y": 989,
+            "width": 784,
+            "height": 173
+          },
+          "content": {
+            "left": 37,
+            "right": 797
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dispatch",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "Calendar",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "This week",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "This month",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Last month",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Custom",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Apply",
+            "primary": false,
+            "radius": 4,
+            "background": "#818181",
+            "part": null
+          },
+          {
+            "name": "All invoices",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "All jobs",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FixFlow"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Past due and still open"
+        },
+        {
+          "target": "invoices",
+          "text": "All invoices"
+        },
+        {
+          "target": "jobs",
+          "text": "All jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "This week",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "This month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Last month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Custom",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Apply",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Revenue by month",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Jobs per technician",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Overdue jobs",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 5,
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "FixFlow",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Dispatch",
+        "Calendar",
+        "This week",
+        "This month",
+        "Last month",
+        "Custom",
+        "1 Oct 2025 – 31 Oct 2025",
+        "Apply",
+        "Open jobs",
+        "27",
+        "Not yet Done or Invoiced",
+        "Overdue jobs",
+        "4",
+        "jobs",
+        "Past due and still open",
+        "Average time to finish",
+        "2.4",
+        "days",
+        "From job created to Done",
+        "Revenue",
+        "€4,860.00",
+        "Paid invoices, this month",
+        "Revenue by month",
+        "Paid invoices · last 6 months",
+        "All invoices",
+        "€2,640",
+        "€3,120",
+        "€1,980",
+        "€4,200",
+        "€3,480",
+        "€4,860",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Jobs per technician",
+        "In range",
+        "Sam Pike",
+        "9",
+        "Ada Nunes",
+        "7",
+        "Ray Okoro",
+        "5",
+        "Unassigned",
+        "2",
+        "Overdue jobs",
+        "All jobs",
+        "Job",
+        "Customer",
+        "Technician",
+        "Due date",
+        "Status",
+        "Lift 2 door sensor fault",
+        "Civic Lifts",
+        "Ada Nunes",
+        "20 Oct 2025",
+        "In progress",
+        "Generator won't hold load",
+        "Marlow Cold Store",
+        "Ray Okoro",
+        "21 Oct 2025",
+        "Waiting for parts",
+        "Split unit icing over",
+        "Northgate Estates",
+        "Sam Pike",
+        "22 Oct 2025",
+        "Assigned",
+        "Quarterly AC service, rooftop units",
+        "Pier 9 Hotel",
+        "Unassigned",
+        "23 Oct 2025",
+        "New"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "parts",
+            "name": "the Parts link"
+          },
+          {
+            "target": "invoices",
+            "name": "the Invoices link"
+          },
+          {
+            "target": "my-jobs",
+            "name": "the My jobs link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - group:\n    - img\n  - text: FixFlow Overview · Dashboard\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - text: Dispatch Calendar\n  - tablist \"Date range\":\n    - tab \"This week\"\n    - tab \"This month\" [selected]\n    - tab \"Last month\"\n    - tab \"Custom\"\n  - text: 1 Oct 2025 – 31 Oct 2025\n  - button \"Apply\"\n  - text: Open jobs 27 Not yet Done or Invoiced Overdue jobs 4jobs Past due and still open Average time to finish 2.4days From job created to Done Revenue €4,860.00 Paid invoices, this month\n  - heading \"Revenue by month\" [level=2]\n  - text: Paid invoices · last 6 months All invoices May Jun Jul Aug Sep Oct\n  - heading \"Jobs per technician\" [level=2]\n  - text: In range Sam Pike 9 Ada Nunes 7 Ray Okoro 5 Unassigned 2\n  - heading \"Overdue jobs\" [level=2]\n  - text: All jobs\n  - table:\n    - rowgroup:\n      - row \"Job Customer Technician Due date Status\":\n        - columnheader \"Job\"\n        - columnheader \"Customer\"\n        - columnheader \"Technician\"\n        - columnheader \"Due date\"\n        - columnheader \"Status\"\n    - rowgroup:\n      - row \"Lift 2 door sensor fault Civic Lifts Ada Nunes 20 Oct 2025 In progress\":\n        - cell \"Lift 2 door sensor fault\"\n        - cell \"Civic Lifts\"\n        - cell \"Ada Nunes\"\n        - cell \"20 Oct 2025\"\n        - cell \"In progress\"\n      - row \"Generator won't hold load Marlow Cold Store Ray Okoro 21 Oct 2025 Waiting for parts\":\n        - cell \"Generator won't hold load\"\n        - cell \"Marlow Cold Store\"\n        - cell \"Ray Okoro\"\n        - cell \"21 Oct 2025\"\n        - cell \"Waiting for parts\"\n      - row \"Split unit icing over Northgate Estates Sam Pike 22 Oct 2025 Assigned\":\n        - cell \"Split unit icing over\"\n        - cell \"Northgate Estates\"\n        - cell \"Sam Pike\"\n        - cell \"22 Oct 2025\"\n        - cell \"Assigned\"\n      - row \"Quarterly AC service, rooftop units Pier 9 Hotel Unassigned 23 Oct 2025 New\":\n        - cell \"Quarterly AC service, rooftop units\"\n        - cell \"Pier 9 Hotel\"\n        - cell \"Unassigned\"\n        - cell \"23 Oct 2025\"\n        - cell \"New\"",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 905,
+        "title": "Dashboard",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "span",
+            "role": "generic",
+            "name": "12",
+            "text": "12",
+            "classes": "ff-side-count",
+            "eid": "e11",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "sidebar",
+            "box": {
+              "x": 213,
+              "y": 172,
+              "width": 13,
+              "height": 17
+            }
+          },
+          "by": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "Dashboard The last 30 days, worked out from jobs and invoices. Dispatch Calenda…",
+            "classes": "",
+            "eid": "content",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 216,
+              "y": 103,
+              "width": 1064,
+              "height": 802
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 240,
+            "y": 122,
+            "width": 362,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 1197,
+            "y": 202,
+            "width": 59,
+            "height": 30
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 240,
+            "y": 0,
+            "width": 1016,
+            "height": 48
+          },
+          "page": {
+            "x": 240,
+            "y": 103,
+            "width": 1016,
+            "height": 802
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 3,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "FF FixFlow Dashboard Dispatch Calendar Jobs12 Customers Parts Invoices My jobs …",
+          "classes": "ff-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 905
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 905
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "content": {
+            "left": 240,
+            "right": 1253
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 905
+          },
+          "content": {
+            "left": 16,
+            "right": 226
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 240,
+            "y": 122,
+            "width": 1016,
+            "height": 54
+          },
+          "content": {
+            "left": 240,
+            "right": 1241
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 240,
+            "y": 200,
+            "width": 1016,
+            "height": 34
+          },
+          "content": {
+            "left": 243,
+            "right": 1256
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Revenue by month",
+          "box": {
+            "x": 240,
+            "y": 374,
+            "width": 573,
+            "height": 245
+          },
+          "content": {
+            "left": 257,
+            "right": 784
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Jobs per technician",
+          "box": {
+            "x": 832,
+            "y": 374,
+            "width": 424,
+            "height": 245
+          },
+          "content": {
+            "left": 849,
+            "right": 1239
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 241,
+            "y": 693,
+            "width": 1014,
+            "height": 173
+          },
+          "content": {
+            "left": 253,
+            "right": 1243
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dispatch",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Calendar",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "This week",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "This month",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Last month",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Custom",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Apply",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "All invoices",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "All jobs",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FF FixFlow"
+        },
+        {
+          "target": "dashboard",
+          "text": "Dashboard"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Jobs12"
+        },
+        {
+          "target": "customers",
+          "text": "Customers"
+        },
+        {
+          "target": "parts",
+          "text": "Parts"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "my-jobs",
+          "text": "My jobs"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Past due and still open"
+        },
+        {
+          "target": "invoices",
+          "text": "All invoices"
+        },
+        {
+          "target": "jobs",
+          "text": "All jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Main menu",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "This week",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "This month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Last month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Custom",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Apply",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Revenue by month",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Jobs per technician",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Overdue jobs",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 5,
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "FF",
+        "FixFlow",
+        "Dashboard",
+        "Dispatch",
+        "Calendar",
+        "Jobs",
+        "12",
+        "Customers",
+        "Parts",
+        "Invoices",
+        "My jobs",
+        "MH",
+        "Mira Hald",
+        "Manager",
+        "Sign out",
+        "Jobs",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Dispatch",
+        "Calendar",
+        "This week",
+        "This month",
+        "Last month",
+        "Custom",
+        "1 Oct 2025 – 31 Oct 2025",
+        "Apply",
+        "Open jobs",
+        "27",
+        "Not yet Done or Invoiced",
+        "Overdue jobs",
+        "4",
+        "jobs",
+        "Past due and still open",
+        "Average time to finish",
+        "2.4",
+        "days",
+        "From job created to Done",
+        "Revenue",
+        "€4,860.00",
+        "Paid invoices, this month",
+        "Revenue by month",
+        "Paid invoices · last 6 months",
+        "All invoices",
+        "€2,640",
+        "€3,120",
+        "€1,980",
+        "€4,200",
+        "€3,480",
+        "€4,860",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Jobs per technician",
+        "In range",
+        "Sam Pike",
+        "9",
+        "Ada Nunes",
+        "7",
+        "Ray Okoro",
+        "5",
+        "Unassigned",
+        "2",
+        "Overdue jobs",
+        "All jobs",
+        "Job",
+        "Customer",
+        "Technician",
+        "Due date",
+        "Status",
+        "Lift 2 door sensor fault",
+        "Civic Lifts",
+        "Ada Nunes",
+        "20 Oct 2025",
+        "In progress",
+        "Generator won't hold load",
+        "Marlow Cold Store",
+        "Ray Okoro",
+        "21 Oct 2025",
+        "Waiting for parts",
+        "Split unit icing over",
+        "Northgate Estates",
+        "Sam Pike",
+        "22 Oct 2025",
+        "Assigned",
+        "Quarterly AC service, rooftop units",
+        "Pier 9 Hotel",
+        "Unassigned",
+        "23 Oct 2025",
+        "New"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "parts",
+            "name": "the Parts link"
+          },
+          {
+            "target": "invoices",
+            "name": "the Invoices link"
+          },
+          {
+            "target": "my-jobs",
+            "name": "the My jobs link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: FixFlow\n    - navigation \"Main menu\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Dispatch\n      - img\n      - text: Calendar\n      - img\n      - text: Jobs 12\n      - img\n      - text: Customers\n      - img\n      - text: Parts\n      - img\n      - text: Invoices\n      - img\n      - text: My jobs\n    - text: MH Mira Hald Manager\n    - img\n    - text: Sign out\n  - text: Jobs\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - text: Overview · Dashboard\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - text: Dispatch Calendar\n  - tablist \"Date range\":\n    - tab \"This week\"\n    - tab \"This month\" [selected]\n    - tab \"Last month\"\n    - tab \"Custom\"\n  - text: 1 Oct 2025 – 31 Oct 2025\n  - button \"Apply\"\n  - text: Open jobs 27 Not yet Done or Invoiced Overdue jobs 4jobs Past due and still open Average time to finish 2.4days From job created to Done Revenue €4,860.00 Paid invoices, this month\n  - heading \"Revenue by month\" [level=2]\n  - text: Paid invoices · last 6 months All invoices May Jun Jul Aug Sep Oct\n  - heading \"Jobs per technician\" [level=2]\n  - text: In range Sam Pike 9 Ada Nunes 7 Ray Okoro 5 Unassigned 2\n  - heading \"Overdue jobs\" [level=2]\n  - text: All jobs\n  - table:\n    - rowgroup:\n      - row \"Job Customer Technician Due date Status\":\n        - columnheader \"Job\"\n        - columnheader \"Customer\"\n        - columnheader \"Technician\"\n        - columnheader \"Due date\"\n        - columnheader \"Status\"\n    - rowgroup:\n      - row \"Lift 2 door sensor fault Civic Lifts Ada Nunes 20 Oct 2025 In progress\":\n        - cell \"Lift 2 door sensor fault\"\n        - cell \"Civic Lifts\"\n        - cell \"Ada Nunes\"\n        - cell \"20 Oct 2025\"\n        - cell \"In progress\"\n      - row \"Generator won't hold load Marlow Cold Store Ray Okoro 21 Oct 2025 Waiting for parts\":\n        - cell \"Generator won't hold load\"\n        - cell \"Marlow Cold Store\"\n        - cell \"Ray Okoro\"\n        - cell \"21 Oct 2025\"\n        - cell \"Waiting for parts\"\n      - row \"Split unit icing over Northgate Estates Sam Pike 22 Oct 2025 Assigned\":\n        - cell \"Split unit icing over\"\n        - cell \"Northgate Estates\"\n        - cell \"Sam Pike\"\n        - cell \"22 Oct 2025\"\n        - cell \"Assigned\"\n      - row \"Quarterly AC service, rooftop units Pier 9 Hotel Unassigned 23 Oct 2025 New\":\n        - cell \"Quarterly AC service, rooftop units\"\n        - cell \"Pier 9 Hotel\"\n        - cell \"Unassigned\"\n        - cell \"23 Oct 2025\"\n        - cell \"New\"",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Dashboard",
+      "url": "file:///workspace/.studio/look/9d79daec-e364-4613-bcdd-d3b37ee4adbb/dashboard-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 905,
+        "title": "Dashboard",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [
+        {
+          "element": {
+            "tag": "span",
+            "role": "generic",
+            "name": "12",
+            "text": "12",
+            "classes": "ff-side-count",
+            "eid": "e11",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": "sidebar",
+            "box": {
+              "x": 213,
+              "y": 172,
+              "width": 13,
+              "height": 17
+            }
+          },
+          "by": {
+            "tag": "div",
+            "role": "generic",
+            "name": "",
+            "text": "Dashboard The last 30 days, worked out from jobs and invoices. Dispatch Calenda…",
+            "classes": "",
+            "eid": "content",
+            "control": false,
+            "decorative": false,
+            "heading": null,
+            "part": null,
+            "box": {
+              "x": 216,
+              "y": 103,
+              "width": 1064,
+              "height": 802
+            }
+          }
+        }
+      ],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Dashboard",
+          "text": "Dashboard",
+          "classes": "ds-h1",
+          "eid": "e15",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 240,
+            "y": 122,
+            "width": 362,
+            "height": 28
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Apply",
+          "text": "Apply",
+          "classes": "ds-btn ds-btn-sm",
+          "eid": "e28",
+          "control": true,
+          "decorative": false,
+          "heading": "Dashboard",
+          "part": null,
+          "box": {
+            "x": 1197,
+            "y": 202,
+            "width": 59,
+            "height": 30
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 240,
+            "y": 0,
+            "width": 1016,
+            "height": 48
+          },
+          "page": {
+            "x": 240,
+            "y": 103,
+            "width": 1016,
+            "height": 802
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 3,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dashboard Dispatch Calendar Jobs Customers Parts Invoices My jobs Sign out FixF…",
+          "classes": "ff-header ff-header-rule",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "atTop": true,
+          "fullWidth": false
+        },
+        "footer": null,
+        "sidebar": {
+          "tag": "aside",
+          "role": "complementary",
+          "name": "",
+          "text": "FF FixFlow Dashboard Dispatch Calendar Jobs12 Customers Parts Invoices My jobs …",
+          "classes": "ff-side",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "sidebar",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 905
+          },
+          "besideContent": true
+        },
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".ff-side { display: flex; flex-direction: column; gap: calc(16px * var(--space-…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 905
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 216,
+            "y": 0,
+            "width": 1064,
+            "height": 51
+          },
+          "content": {
+            "left": 240,
+            "right": 1253
+          }
+        },
+        {
+          "kind": "sidebar",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 248,
+            "height": 905
+          },
+          "content": {
+            "left": 16,
+            "right": 226
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "Dashboard",
+          "box": {
+            "x": 240,
+            "y": 122,
+            "width": 1016,
+            "height": 54
+          },
+          "content": {
+            "left": 240,
+            "right": 1241
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 240,
+            "y": 200,
+            "width": 1016,
+            "height": 34
+          },
+          "content": {
+            "left": 243,
+            "right": 1256
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Revenue by month",
+          "box": {
+            "x": 240,
+            "y": 374,
+            "width": 573,
+            "height": 245
+          },
+          "content": {
+            "left": 257,
+            "right": 784
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Jobs per technician",
+          "box": {
+            "x": 832,
+            "y": 374,
+            "width": 424,
+            "height": 245
+          },
+          "content": {
+            "left": 849,
+            "right": 1239
+          }
+        },
+        {
+          "kind": "section",
+          "name": "",
+          "box": {
+            "x": 241,
+            "y": 693,
+            "width": 1014,
+            "height": 173
+          },
+          "content": {
+            "left": 253,
+            "right": 1243
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Inter Variable",
+        "headingFont": "Manrope Variable",
+        "buttons": [
+          {
+            "name": "Sign out",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": "sidebar"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dispatch",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "Calendar",
+            "primary": false,
+            "radius": 4,
+            "background": "#171717",
+            "part": null
+          },
+          {
+            "name": "This week",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "This month",
+            "primary": false,
+            "radius": 4,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Last month",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Custom",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Apply",
+            "primary": false,
+            "radius": 4,
+            "background": "#818181",
+            "part": null
+          },
+          {
+            "name": "All invoices",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "All jobs",
+            "primary": false,
+            "radius": 4,
+            "background": null,
+            "part": null
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "not-allowed",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "dashboard",
+          "text": "FF FixFlow"
+        },
+        {
+          "target": "dashboard",
+          "text": "Dashboard"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Jobs12"
+        },
+        {
+          "target": "customers",
+          "text": "Customers"
+        },
+        {
+          "target": "parts",
+          "text": "Parts"
+        },
+        {
+          "target": "invoices",
+          "text": "Invoices"
+        },
+        {
+          "target": "my-jobs",
+          "text": "My jobs"
+        },
+        {
+          "target": "sign-in",
+          "text": "Sign out"
+        },
+        {
+          "target": "dispatch",
+          "text": "Dispatch"
+        },
+        {
+          "target": "calendar",
+          "text": "Calendar"
+        },
+        {
+          "target": "jobs",
+          "text": "Past due and still open"
+        },
+        {
+          "target": "invoices",
+          "text": "All invoices"
+        },
+        {
+          "target": "jobs",
+          "text": "All jobs"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "complementary",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Main menu",
+          "depth": 2
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 3
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Dashboard",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "form",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "tab",
+          "name": "This week",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "This month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Last month",
+          "depth": 2
+        },
+        {
+          "role": "tab",
+          "name": "Custom",
+          "depth": 2
+        },
+        {
+          "role": "button",
+          "name": "Apply",
+          "depth": 2
+        },
+        {
+          "role": "heading",
+          "name": "Revenue by month",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Jobs per technician",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Overdue jobs",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "table",
+          "name": "",
+          "rows": 5,
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "FF",
+        "FixFlow",
+        "Dashboard",
+        "Dispatch",
+        "Calendar",
+        "Jobs",
+        "12",
+        "Customers",
+        "Parts",
+        "Invoices",
+        "My jobs",
+        "MH",
+        "Mira Hald",
+        "Manager",
+        "Sign out",
+        "Jobs",
+        "Overview ·",
+        "Dashboard",
+        "The last 30 days, worked out from jobs and invoices.",
+        "Dispatch",
+        "Calendar",
+        "This week",
+        "This month",
+        "Last month",
+        "Custom",
+        "1 Oct 2025 – 31 Oct 2025",
+        "Apply",
+        "Open jobs",
+        "27",
+        "Not yet Done or Invoiced",
+        "Overdue jobs",
+        "4",
+        "jobs",
+        "Past due and still open",
+        "Average time to finish",
+        "2.4",
+        "days",
+        "From job created to Done",
+        "Revenue",
+        "€4,860.00",
+        "Paid invoices, this month",
+        "Revenue by month",
+        "Paid invoices · last 6 months",
+        "All invoices",
+        "€2,640",
+        "€3,120",
+        "€1,980",
+        "€4,200",
+        "€3,480",
+        "€4,860",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Jobs per technician",
+        "In range",
+        "Sam Pike",
+        "9",
+        "Ada Nunes",
+        "7",
+        "Ray Okoro",
+        "5",
+        "Unassigned",
+        "2",
+        "Overdue jobs",
+        "All jobs",
+        "Job",
+        "Customer",
+        "Technician",
+        "Due date",
+        "Status",
+        "Lift 2 door sensor fault",
+        "Civic Lifts",
+        "Ada Nunes",
+        "20 Oct 2025",
+        "In progress",
+        "Generator won't hold load",
+        "Marlow Cold Store",
+        "Ray Okoro",
+        "21 Oct 2025",
+        "Waiting for parts",
+        "Split unit icing over",
+        "Northgate Estates",
+        "Sam Pike",
+        "22 Oct 2025",
+        "Assigned",
+        "Quarterly AC service, rooftop units",
+        "Pier 9 Hotel",
+        "Unassigned",
+        "23 Oct 2025",
+        "New"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 7,
+        "dead": [],
+        "unknownGotos": [
+          {
+            "target": "parts",
+            "name": "the Parts link"
+          },
+          {
+            "target": "invoices",
+            "name": "the Invoices link"
+          },
+          {
+            "target": "my-jobs",
+            "name": "the My jobs link"
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - complementary:\n    - text: FixFlow\n    - navigation \"Main menu\":\n      - img\n      - text: Dashboard\n      - img\n      - text: Dispatch\n      - img\n      - text: Calendar\n      - img\n      - text: Jobs 12\n      - img\n      - text: Customers\n      - img\n      - text: Parts\n      - img\n      - text: Invoices\n      - img\n      - text: My jobs\n    - text: MH Mira Hald Manager\n    - img\n    - text: Sign out\n  - text: Jobs\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - text: Overview · Dashboard\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - heading \"Dashboard\" [level=1]\n  - paragraph: The last 30 days, worked out from jobs and invoices.\n  - text: Dispatch Calendar\n  - tablist \"Date range\":\n    - tab \"This week\"\n    - tab \"This month\" [selected]\n    - tab \"Last month\"\n    - tab \"Custom\"\n  - text: 1 Oct 2025 – 31 Oct 2025\n  - button \"Apply\"\n  - text: Open jobs 27 Not yet Done or Invoiced Overdue jobs 4jobs Past due and still open Average time to finish 2.4days From job created to Done Revenue €4,860.00 Paid invoices, this month\n  - heading \"Revenue by month\" [level=2]\n  - text: Paid invoices · last 6 months All invoices May Jun Jul Aug Sep Oct\n  - heading \"Jobs per technician\" [level=2]\n  - text: In range Sam Pike 9 Ada Nunes 7 Ray Okoro 5 Unassigned 2\n  - heading \"Overdue jobs\" [level=2]\n  - text: All jobs\n  - table:\n    - rowgroup:\n      - row \"Job Customer Technician Due date Status\":\n        - columnheader \"Job\"\n        - columnheader \"Customer\"\n        - columnheader \"Technician\"\n        - columnheader \"Due date\"\n        - columnheader \"Status\"\n    - rowgroup:\n      - row \"Lift 2 door sensor fault Civic Lifts Ada Nunes 20 Oct 2025 In progress\":\n        - cell \"Lift 2 door sensor fault\"\n        - cell \"Civic Lifts\"\n        - cell \"Ada Nunes\"\n        - cell \"20 Oct 2025\"\n        - cell \"In progress\"\n      - row \"Generator won't hold load Marlow Cold Store Ray Okoro 21 Oct 2025 Waiting for parts\":\n        - cell \"Generator won't hold load\"\n        - cell \"Marlow Cold Store\"\n        - cell \"Ray Okoro\"\n        - cell \"21 Oct 2025\"\n        - cell \"Waiting for parts\"\n      - row \"Split unit icing over Northgate Estates Sam Pike 22 Oct 2025 Assigned\":\n        - cell \"Split unit icing over\"\n        - cell \"Northgate Estates\"\n        - cell \"Sam Pike\"\n        - cell \"22 Oct 2025\"\n        - cell \"Assigned\"\n      - row \"Quarterly AC service, rooftop units Pier 9 Hotel Unassigned 23 Oct 2025 New\":\n        - cell \"Quarterly AC service, rooftop units\"\n        - cell \"Pier 9 Hotel\"\n        - cell \"Unassigned\"\n        - cell \"23 Oct 2025\"\n        - cell \"New\"",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-26T22:20:38.254Z"
+}
